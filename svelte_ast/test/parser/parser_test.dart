@@ -4,7 +4,6 @@ library;
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:svelte_ast/src/reflection.dart';
 import 'package:svelte_ast/svelte_ast.dart';
 import 'package:test/test.dart';
 
@@ -45,7 +44,7 @@ void main() {
         File input = File.fromUri(sample.uri.resolve('input.svelte'));
         String content = input.readAsStringSync();
         Root root = parse(content, uri: input.uri);
-        actual = root.toJson(mapper);
+        actual = root.toJson(jsonMapper);
         expected = parseFile(sample.uri.resolve('output.json'));
 
         if (expected == null) {

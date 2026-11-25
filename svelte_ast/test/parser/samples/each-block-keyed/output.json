@@ -49,21 +49,6 @@
                         "type": "IDENTIFIER",
                         "lexeme": "todo"
                       },
-                      "ancestorCascade": null,
-                      "beginToken": {
-                        "start": 38,
-                        "end": 42,
-                        "type": "IDENTIFIER",
-                        "lexeme": "todo"
-                      },
-                      "endToken": {
-                        "start": 38,
-                        "end": 42,
-                        "type": "IDENTIFIER",
-                        "lexeme": "todo"
-                      },
-                      "isQualified": "@error { Null check operator used on a null value }",
-                      "isSynthetic": false,
                       "name": "todo"
                     }
                   }
@@ -91,21 +76,6 @@
             "type": "IDENTIFIER",
             "lexeme": "todos"
           },
-          "ancestorCascade": null,
-          "beginToken": {
-            "start": 7,
-            "end": 12,
-            "type": "IDENTIFIER",
-            "lexeme": "todos"
-          },
-          "endToken": {
-            "start": 7,
-            "end": 12,
-            "type": "IDENTIFIER",
-            "lexeme": "todos"
-          },
-          "isQualified": "@error { Null check operator used on a null value }",
-          "isSynthetic": false,
           "name": "todos"
         },
         "context": {
@@ -113,6 +83,21 @@
           "@toString": "todo(todo.id)",
           "start": 16,
           "end": 30,
+          "type": {
+            "@class": "NamedType",
+            "@toString": "todo",
+            "start": 16,
+            "end": 20,
+            "importPrefix": null,
+            "name": {
+              "start": 16,
+              "end": 20,
+              "type": "IDENTIFIER",
+              "lexeme": "todo"
+            },
+            "typeArguments": null,
+            "question": null
+          },
           "leftParenthesis": {
             "start": 21,
             "end": 22,
@@ -125,18 +110,6 @@
               "@toString": "todo.id",
               "start": 22,
               "end": 29,
-              "beginToken": {
-                "start": 22,
-                "end": 26,
-                "type": "IDENTIFIER",
-                "lexeme": "todo"
-              },
-              "endToken": {
-                "start": 27,
-                "end": 29,
-                "type": "IDENTIFIER",
-                "lexeme": "id"
-              },
               "name": null,
               "pattern": {
                 "@class": "ConstantPattern",
@@ -144,40 +117,29 @@
                 "start": 22,
                 "end": 29,
                 "constKeyword": null,
-                "beginToken": {
-                  "start": 22,
-                  "end": 26,
-                  "type": "IDENTIFIER",
-                  "lexeme": "todo"
-                },
-                "endToken": {
-                  "start": 27,
-                  "end": 29,
-                  "type": "IDENTIFIER",
-                  "lexeme": "id"
-                },
                 "expression": {
                   "@class": "PrefixedIdentifier",
                   "@toString": "todo.id",
                   "start": 22,
                   "end": 29,
+                  "prefix": {
+                    "@class": "SimpleIdentifier",
+                    "@toString": "todo",
+                    "start": 22,
+                    "end": 26,
+                    "token": {
+                      "start": 22,
+                      "end": 26,
+                      "type": "IDENTIFIER",
+                      "lexeme": "todo"
+                    },
+                    "name": "todo"
+                  },
                   "period": {
                     "start": 26,
                     "end": 27,
                     "type": "PERIOD",
                     "lexeme": "."
-                  },
-                  "beginToken": {
-                    "start": 22,
-                    "end": 26,
-                    "type": "IDENTIFIER",
-                    "lexeme": "todo"
-                  },
-                  "endToken": {
-                    "start": 27,
-                    "end": 29,
-                    "type": "IDENTIFIER",
-                    "lexeme": "id"
                   },
                   "identifier": {
                     "@class": "SimpleIdentifier",
@@ -190,59 +152,10 @@
                       "type": "IDENTIFIER",
                       "lexeme": "id"
                     },
-                    "ancestorCascade": null,
-                    "beginToken": {
-                      "start": 27,
-                      "end": 29,
-                      "type": "IDENTIFIER",
-                      "lexeme": "id"
-                    },
-                    "endToken": {
-                      "start": 27,
-                      "end": 29,
-                      "type": "IDENTIFIER",
-                      "lexeme": "id"
-                    },
-                    "isQualified": true,
-                    "isSynthetic": false,
                     "name": "id"
-                  },
-                  "isDeferred": false,
-                  "name": "todo.id",
-                  "prefix": {
-                    "@class": "SimpleIdentifier",
-                    "@toString": "todo",
-                    "start": 22,
-                    "end": 26,
-                    "token": {
-                      "start": 22,
-                      "end": 26,
-                      "type": "IDENTIFIER",
-                      "lexeme": "todo"
-                    },
-                    "ancestorCascade": null,
-                    "beginToken": {
-                      "start": 22,
-                      "end": 26,
-                      "type": "IDENTIFIER",
-                      "lexeme": "todo"
-                    },
-                    "endToken": {
-                      "start": 22,
-                      "end": 26,
-                      "type": "IDENTIFIER",
-                      "lexeme": "todo"
-                    },
-                    "isQualified": false,
-                    "isSynthetic": false,
-                    "name": "todo"
                   }
-                },
-                "unParenthesized": "@seen"
-              },
-              "isSynthetic": false,
-              "length": 7,
-              "offset": 22
+                }
+              }
             }
           ],
           "rightParenthesis": {
@@ -250,49 +163,7 @@
             "end": 30,
             "type": "CLOSE_PAREN",
             "lexeme": ")"
-          },
-          "beginToken": {
-            "start": 16,
-            "end": 20,
-            "type": "IDENTIFIER",
-            "lexeme": "todo"
-          },
-          "endToken": {
-            "start": 29,
-            "end": 30,
-            "type": "CLOSE_PAREN",
-            "lexeme": ")"
-          },
-          "type": {
-            "@class": "NamedType",
-            "@toString": "todo",
-            "start": 16,
-            "end": 20,
-            "name": {
-              "start": 16,
-              "end": 20,
-              "type": "IDENTIFIER",
-              "lexeme": "todo"
-            },
-            "question": null,
-            "beginToken": {
-              "start": 16,
-              "end": 20,
-              "type": "IDENTIFIER",
-              "lexeme": "todo"
-            },
-            "endToken": {
-              "start": 16,
-              "end": 20,
-              "type": "IDENTIFIER",
-              "lexeme": "todo"
-            },
-            "importPrefix": null,
-            "isDeferred": false,
-            "isSynthetic": false,
-            "typeArguments": null
-          },
-          "unParenthesized": "@seen { self }"
+          }
         },
         "index": null,
         "key": null

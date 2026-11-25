@@ -17,7 +17,7 @@ extension ExpressionParser on Parser {
       start,
     );
 
-    return dart.SimpleIdentifierImpl(token: token);
+    return dart.SimpleIdentifierImpl.v1Projection(token: token);
   }
 
   dart.StringLiteral simpleString(int start, String value) {
@@ -82,16 +82,25 @@ extension ExpressionParser on Parser {
 
           Object? identifiers = parser.astBuilder.pop();
 
-          if (identifiers is! List<dart.SimpleIdentifier>) {
+          List<dart.SimpleIdentifier> result;
+
+          if (identifiers is List<dart.SimpleIdentifier>) {
+            result = identifiers;
+          } else if (identifiers is List<dart.Token>) {
+            result = <dart.SimpleIdentifier>[
+              for (var token in identifiers)
+                dart.SimpleIdentifierImpl.v1Projection(token: token),
+            ];
+          } else {
             // TODO(ast): add error function.
             dartError('Expected parameters.', token.offset);
           }
 
-          if (identifiers.isNotEmpty) {
-            position = identifiers.last.end;
+          if (result.isNotEmpty) {
+            position = result.last.end;
           }
 
-          return identifiers;
+          return result;
         },
       );
     } on dart.Diagnostic catch (error) {
@@ -144,13 +153,13 @@ extension ExpressionParser on Parser {
 
           Object? expression = parser.astBuilder.pop();
 
-          if (expression is! dart.Expression) {
+          if (expression is! dart.ExpressionImpl) {
             // TODO(ast): add error function.
             dartError('Expected an expression.', token.offset);
           }
 
           position = expression.end;
-          return expression;
+          return dart.V1Projection.toV1Expression(expression);
         },
       );
     } on dart.Diagnostic catch (error) {

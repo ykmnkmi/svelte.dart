@@ -23,157 +23,7 @@
               "@toString": "() => visible = !visible",
               "start": 19,
               "end": 43,
-              "wasFunctionTypeSupplied": false,
-              "beginToken": {
-                "start": 19,
-                "end": 20,
-                "type": "OPEN_PAREN",
-                "lexeme": "("
-              },
-              "body": {
-                "@class": "ExpressionFunctionBody",
-                "@toString": "=> visible = !visible",
-                "start": 22,
-                "end": 43,
-                "keyword": null,
-                "star": null,
-                "functionDefinition": {
-                  "start": 22,
-                  "end": 24,
-                  "type": "FUNCTION",
-                  "lexeme": "=>"
-                },
-                "semicolon": null,
-                "beginToken": {
-                  "start": 22,
-                  "end": 24,
-                  "type": "FUNCTION",
-                  "lexeme": "=>"
-                },
-                "endToken": {
-                  "start": 36,
-                  "end": 43,
-                  "type": "IDENTIFIER",
-                  "lexeme": "visible"
-                },
-                "expression": {
-                  "@class": "AssignmentExpression",
-                  "@toString": "visible = !visible",
-                  "start": 25,
-                  "end": 43,
-                  "operator": {
-                    "start": 33,
-                    "end": 34,
-                    "type": "EQ",
-                    "lexeme": "="
-                  },
-                  "beginToken": {
-                    "start": 25,
-                    "end": 32,
-                    "type": "IDENTIFIER",
-                    "lexeme": "visible"
-                  },
-                  "endToken": {
-                    "start": 36,
-                    "end": 43,
-                    "type": "IDENTIFIER",
-                    "lexeme": "visible"
-                  },
-                  "leftHandSide": {
-                    "@class": "SimpleIdentifier",
-                    "@toString": "visible",
-                    "start": 25,
-                    "end": 32,
-                    "token": {
-                      "start": 25,
-                      "end": 32,
-                      "type": "IDENTIFIER",
-                      "lexeme": "visible"
-                    },
-                    "ancestorCascade": null,
-                    "beginToken": {
-                      "start": 25,
-                      "end": 32,
-                      "type": "IDENTIFIER",
-                      "lexeme": "visible"
-                    },
-                    "endToken": {
-                      "start": 25,
-                      "end": 32,
-                      "type": "IDENTIFIER",
-                      "lexeme": "visible"
-                    },
-                    "isQualified": false,
-                    "isSynthetic": false,
-                    "name": "visible"
-                  },
-                  "rightHandSide": {
-                    "@class": "PrefixExpression",
-                    "@toString": "!visible",
-                    "start": 35,
-                    "end": 43,
-                    "operator": {
-                      "start": 35,
-                      "end": 36,
-                      "type": "BANG",
-                      "lexeme": "!"
-                    },
-                    "beginToken": {
-                      "start": 35,
-                      "end": 36,
-                      "type": "BANG",
-                      "lexeme": "!"
-                    },
-                    "endToken": {
-                      "start": 36,
-                      "end": 43,
-                      "type": "IDENTIFIER",
-                      "lexeme": "visible"
-                    },
-                    "operand": {
-                      "@class": "SimpleIdentifier",
-                      "@toString": "visible",
-                      "start": 36,
-                      "end": 43,
-                      "token": {
-                        "start": 36,
-                        "end": 43,
-                        "type": "IDENTIFIER",
-                        "lexeme": "visible"
-                      },
-                      "ancestorCascade": null,
-                      "beginToken": {
-                        "start": 36,
-                        "end": 43,
-                        "type": "IDENTIFIER",
-                        "lexeme": "visible"
-                      },
-                      "endToken": {
-                        "start": 36,
-                        "end": 43,
-                        "type": "IDENTIFIER",
-                        "lexeme": "visible"
-                      },
-                      "isQualified": false,
-                      "isSynthetic": false,
-                      "name": "visible"
-                    },
-                    "canBeConst": false,
-                    "inConstantContext": false,
-                    "isAssignable": false,
-                    "unParenthesized": "@seen"
-                  }
-                },
-                "isAsynchronous": false,
-                "isGenerator": false,
-                "isSynchronous": true
-              },
-              "endToken": {
-                "start": 36,
-                "end": 43,
-                "type": "IDENTIFIER",
-                "lexeme": "visible"
-              },
+              "typeParameters": null,
               "parameters": {
                 "@class": "FormalParameterList",
                 "@toString": "()",
@@ -193,28 +43,73 @@
                   "end": 21,
                   "type": "CLOSE_PAREN",
                   "lexeme": ")"
-                },
-                "beginToken": {
-                  "start": 19,
-                  "end": 20,
-                  "type": "OPEN_PAREN",
-                  "lexeme": "("
-                },
-                "endToken": {
-                  "start": 20,
-                  "end": 21,
-                  "type": "CLOSE_PAREN",
-                  "lexeme": ")"
-                },
-                "isSynthetic": false,
-                "length": 2,
-                "offset": 19
+                }
               },
-              "typeParameters": null,
-              "canBeConst": false,
-              "inConstantContext": false,
-              "isAssignable": false,
-              "unParenthesized": "@seen { self }"
+              "body": {
+                "@class": "ExpressionFunctionBody",
+                "@toString": "=> visible = !visible",
+                "start": 22,
+                "end": 43,
+                "keyword": null,
+                "star": null,
+                "functionDefinition": {
+                  "start": 22,
+                  "end": 24,
+                  "type": "FUNCTION",
+                  "lexeme": "=>"
+                },
+                "expression": {
+                  "@class": "AssignmentExpression",
+                  "@toString": "visible = !visible",
+                  "start": 25,
+                  "end": 43,
+                  "leftHandSide": {
+                    "@class": "SimpleIdentifier",
+                    "@toString": "visible",
+                    "start": 25,
+                    "end": 32,
+                    "token": {
+                      "start": 25,
+                      "end": 32,
+                      "type": "IDENTIFIER",
+                      "lexeme": "visible"
+                    },
+                    "name": "visible"
+                  },
+                  "operator": {
+                    "start": 33,
+                    "end": 34,
+                    "type": "EQ",
+                    "lexeme": "="
+                  },
+                  "rightHandSide": {
+                    "@class": "PrefixExpression",
+                    "@toString": "!visible",
+                    "start": 35,
+                    "end": 43,
+                    "operator": {
+                      "start": 35,
+                      "end": 36,
+                      "type": "BANG",
+                      "lexeme": "!"
+                    },
+                    "operand": {
+                      "@class": "SimpleIdentifier",
+                      "@toString": "visible",
+                      "start": 36,
+                      "end": 43,
+                      "token": {
+                        "start": 36,
+                        "end": 43,
+                        "type": "IDENTIFIER",
+                        "lexeme": "visible"
+                      },
+                      "name": "visible"
+                    }
+                  }
+                },
+                "semicolon": null
+              }
             },
             "modifiers": []
           }
@@ -257,21 +152,6 @@
             "type": "IDENTIFIER",
             "lexeme": "visible"
           },
-          "ancestorCascade": null,
-          "beginToken": {
-            "start": 68,
-            "end": 75,
-            "type": "IDENTIFIER",
-            "lexeme": "visible"
-          },
-          "endToken": {
-            "start": 68,
-            "end": 75,
-            "type": "IDENTIFIER",
-            "lexeme": "visible"
-          },
-          "isQualified": "@error { Null check operator used on a null value }",
-          "isSynthetic": false,
           "name": "visible"
         },
         "consequent": {

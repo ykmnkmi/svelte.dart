@@ -49,21 +49,6 @@
                         "type": "IDENTIFIER",
                         "lexeme": "name"
                       },
-                      "ancestorCascade": null,
-                      "beginToken": {
-                        "start": 45,
-                        "end": 49,
-                        "type": "IDENTIFIER",
-                        "lexeme": "name"
-                      },
-                      "endToken": {
-                        "start": 45,
-                        "end": 49,
-                        "type": "IDENTIFIER",
-                        "lexeme": "name"
-                      },
-                      "isQualified": "@error { Null check operator used on a null value }",
-                      "isSynthetic": false,
                       "name": "name"
                     }
                   },
@@ -83,24 +68,6 @@
                       "@toString": "cool ? 'cool' : 'not cool'",
                       "start": 55,
                       "end": 81,
-                      "question": {
-                        "start": 60,
-                        "end": 61,
-                        "type": "QUESTION",
-                        "lexeme": "?"
-                      },
-                      "colon": {
-                        "start": 69,
-                        "end": 70,
-                        "type": "COLON",
-                        "lexeme": ":"
-                      },
-                      "beginToken": {
-                        "start": 55,
-                        "end": 59,
-                        "type": "IDENTIFIER",
-                        "lexeme": "cool"
-                      },
                       "condition": {
                         "@class": "SimpleIdentifier",
                         "@toString": "cool",
@@ -112,59 +79,13 @@
                           "type": "IDENTIFIER",
                           "lexeme": "cool"
                         },
-                        "ancestorCascade": null,
-                        "beginToken": {
-                          "start": 55,
-                          "end": 59,
-                          "type": "IDENTIFIER",
-                          "lexeme": "cool"
-                        },
-                        "endToken": {
-                          "start": 55,
-                          "end": 59,
-                          "type": "IDENTIFIER",
-                          "lexeme": "cool"
-                        },
-                        "isQualified": false,
-                        "isSynthetic": false,
                         "name": "cool"
                       },
-                      "elseExpression": {
-                        "@class": "SimpleStringLiteral",
-                        "@toString": "'not cool'",
-                        "start": 71,
-                        "end": 81,
-                        "literal": {
-                          "start": 71,
-                          "end": 81,
-                          "type": "STRING",
-                          "lexeme": "'not cool'"
-                        },
-                        "value": "not cool",
-                        "beginToken": {
-                          "start": 71,
-                          "end": 81,
-                          "type": "STRING",
-                          "lexeme": "'not cool'"
-                        },
-                        "contentsEnd": 80,
-                        "contentsOffset": 72,
-                        "endToken": {
-                          "start": 71,
-                          "end": 81,
-                          "type": "STRING",
-                          "lexeme": "'not cool'"
-                        },
-                        "isMultiline": false,
-                        "isRaw": false,
-                        "isSingleQuoted": true,
-                        "isSynthetic": false
-                      },
-                      "endToken": {
-                        "start": 71,
-                        "end": 81,
-                        "type": "STRING",
-                        "lexeme": "'not cool'"
+                      "question": {
+                        "start": 60,
+                        "end": 61,
+                        "type": "QUESTION",
+                        "lexeme": "?"
                       },
                       "thenExpression": {
                         "@class": "SimpleStringLiteral",
@@ -177,30 +98,27 @@
                           "type": "STRING",
                           "lexeme": "'cool'"
                         },
-                        "value": "cool",
-                        "beginToken": {
-                          "start": 62,
-                          "end": 68,
-                          "type": "STRING",
-                          "lexeme": "'cool'"
-                        },
-                        "contentsEnd": 67,
-                        "contentsOffset": 63,
-                        "endToken": {
-                          "start": 62,
-                          "end": 68,
-                          "type": "STRING",
-                          "lexeme": "'cool'"
-                        },
-                        "isMultiline": false,
-                        "isRaw": false,
-                        "isSingleQuoted": true,
-                        "isSynthetic": false
+                        "value": "cool"
                       },
-                      "canBeConst": false,
-                      "inConstantContext": false,
-                      "isAssignable": false,
-                      "unParenthesized": "@seen { self }"
+                      "colon": {
+                        "start": 69,
+                        "end": 70,
+                        "type": "COLON",
+                        "lexeme": ":"
+                      },
+                      "elseExpression": {
+                        "@class": "SimpleStringLiteral",
+                        "@toString": "'not cool'",
+                        "start": 71,
+                        "end": 81,
+                        "literal": {
+                          "start": 71,
+                          "end": 81,
+                          "type": "STRING",
+                          "lexeme": "'not cool'"
+                        },
+                        "value": "not cool"
+                      }
                     }
                   }
                 ]
@@ -227,21 +145,6 @@
             "type": "IDENTIFIER",
             "lexeme": "people"
           },
-          "ancestorCascade": null,
-          "beginToken": {
-            "start": 7,
-            "end": 13,
-            "type": "IDENTIFIER",
-            "lexeme": "people"
-          },
-          "endToken": {
-            "start": 7,
-            "end": 13,
-            "type": "IDENTIFIER",
-            "lexeme": "people"
-          },
-          "isQualified": "@error { Null check operator used on a null value }",
-          "isSynthetic": false,
           "name": "people"
         },
         "context": {
@@ -249,6 +152,21 @@
           "@toString": "People(: name, : cool)",
           "start": 17,
           "end": 37,
+          "type": {
+            "@class": "NamedType",
+            "@toString": "People",
+            "start": 17,
+            "end": 23,
+            "importPrefix": null,
+            "name": {
+              "start": 17,
+              "end": 23,
+              "type": "IDENTIFIER",
+              "lexeme": "People"
+            },
+            "typeArguments": null,
+            "question": null
+          },
           "leftParenthesis": {
             "start": 23,
             "end": 24,
@@ -261,18 +179,6 @@
               "@toString": ": name",
               "start": 24,
               "end": 29,
-              "beginToken": {
-                "start": 24,
-                "end": 25,
-                "type": "COLON",
-                "lexeme": ":"
-              },
-              "endToken": {
-                "start": 25,
-                "end": 29,
-                "type": "IDENTIFIER",
-                "lexeme": "name"
-              },
               "name": {
                 "@class": "PatternFieldName",
                 "@toString": ":",
@@ -284,68 +190,26 @@
                   "end": 25,
                   "type": "COLON",
                   "lexeme": ":"
-                },
-                "beginToken": {
-                  "start": 24,
-                  "end": 25,
-                  "type": "COLON",
-                  "lexeme": ":"
-                },
-                "endToken": {
-                  "start": 24,
-                  "end": 25,
-                  "type": "COLON",
-                  "lexeme": ":"
-                },
-                "isSynthetic": false,
-                "length": 1,
-                "offset": 24
+                }
               },
               "pattern": {
                 "@class": "AssignedVariablePattern",
                 "@toString": "name",
                 "start": 25,
                 "end": 29,
-                "beginToken": {
-                  "start": 25,
-                  "end": 29,
-                  "type": "IDENTIFIER",
-                  "lexeme": "name"
-                },
-                "endToken": {
-                  "start": 25,
-                  "end": 29,
-                  "type": "IDENTIFIER",
-                  "lexeme": "name"
-                },
                 "name": {
                   "start": 25,
                   "end": 29,
                   "type": "IDENTIFIER",
                   "lexeme": "name"
                 }
-              },
-              "isSynthetic": false,
-              "length": 5,
-              "offset": 24
+              }
             },
             {
               "@class": "PatternField",
               "@toString": ": cool",
               "start": 31,
               "end": 36,
-              "beginToken": {
-                "start": 31,
-                "end": 32,
-                "type": "COLON",
-                "lexeme": ":"
-              },
-              "endToken": {
-                "start": 32,
-                "end": 36,
-                "type": "IDENTIFIER",
-                "lexeme": "cool"
-              },
               "name": {
                 "@class": "PatternFieldName",
                 "@toString": ":",
@@ -357,50 +221,20 @@
                   "end": 32,
                   "type": "COLON",
                   "lexeme": ":"
-                },
-                "beginToken": {
-                  "start": 31,
-                  "end": 32,
-                  "type": "COLON",
-                  "lexeme": ":"
-                },
-                "endToken": {
-                  "start": 31,
-                  "end": 32,
-                  "type": "COLON",
-                  "lexeme": ":"
-                },
-                "isSynthetic": false,
-                "length": 1,
-                "offset": 31
+                }
               },
               "pattern": {
                 "@class": "AssignedVariablePattern",
                 "@toString": "cool",
                 "start": 32,
                 "end": 36,
-                "beginToken": {
-                  "start": 32,
-                  "end": 36,
-                  "type": "IDENTIFIER",
-                  "lexeme": "cool"
-                },
-                "endToken": {
-                  "start": 32,
-                  "end": 36,
-                  "type": "IDENTIFIER",
-                  "lexeme": "cool"
-                },
                 "name": {
                   "start": 32,
                   "end": 36,
                   "type": "IDENTIFIER",
                   "lexeme": "cool"
                 }
-              },
-              "isSynthetic": false,
-              "length": 5,
-              "offset": 31
+              }
             }
           ],
           "rightParenthesis": {
@@ -408,49 +242,7 @@
             "end": 37,
             "type": "CLOSE_PAREN",
             "lexeme": ")"
-          },
-          "beginToken": {
-            "start": 17,
-            "end": 23,
-            "type": "IDENTIFIER",
-            "lexeme": "People"
-          },
-          "endToken": {
-            "start": 36,
-            "end": 37,
-            "type": "CLOSE_PAREN",
-            "lexeme": ")"
-          },
-          "type": {
-            "@class": "NamedType",
-            "@toString": "People",
-            "start": 17,
-            "end": 23,
-            "name": {
-              "start": 17,
-              "end": 23,
-              "type": "IDENTIFIER",
-              "lexeme": "People"
-            },
-            "question": null,
-            "beginToken": {
-              "start": 17,
-              "end": 23,
-              "type": "IDENTIFIER",
-              "lexeme": "People"
-            },
-            "endToken": {
-              "start": 17,
-              "end": 23,
-              "type": "IDENTIFIER",
-              "lexeme": "People"
-            },
-            "importPrefix": null,
-            "isDeferred": false,
-            "isSynthetic": false,
-            "typeArguments": null
-          },
-          "unParenthesized": "@seen { self }"
+          }
         },
         "index": null,
         "key": null

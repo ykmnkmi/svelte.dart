@@ -49,25 +49,7 @@
                   "type": "STRING",
                   "lexeme": "''"
                 },
-                "value": "",
-                "beginToken": {
-                  "start": 13,
-                  "end": 15,
-                  "type": "STRING",
-                  "lexeme": "''"
-                },
-                "contentsEnd": 14,
-                "contentsOffset": 14,
-                "endToken": {
-                  "start": 13,
-                  "end": 15,
-                  "type": "STRING",
-                  "lexeme": "''"
-                },
-                "isMultiline": false,
-                "isRaw": false,
-                "isSingleQuoted": true,
-                "isSynthetic": false
+                "value": ""
               }
             },
             "modifiers": []
@@ -109,25 +91,7 @@
                     "type": "STRING",
                     "lexeme": "''"
                   },
-                  "value": "",
-                  "beginToken": {
-                    "start": 26,
-                    "end": 28,
-                    "type": "STRING",
-                    "lexeme": "''"
-                  },
-                  "contentsEnd": 27,
-                  "contentsOffset": 27,
-                  "endToken": {
-                    "start": 26,
-                    "end": 28,
-                    "type": "STRING",
-                    "lexeme": "''"
-                  },
-                  "isMultiline": false,
-                  "isRaw": false,
-                  "isSingleQuoted": true,
-                  "isSynthetic": false
+                  "value": ""
                 }
               }
             ],

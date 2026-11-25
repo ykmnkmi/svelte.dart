@@ -47,21 +47,6 @@
                   "type": "IDENTIFIER",
                   "lexeme": "name"
                 },
-                "ancestorCascade": null,
-                "beginToken": {
-                  "start": 53,
-                  "end": 57,
-                  "type": "IDENTIFIER",
-                  "lexeme": "name"
-                },
-                "endToken": {
-                  "start": 53,
-                  "end": 57,
-                  "type": "IDENTIFIER",
-                  "lexeme": "name"
-                },
-                "isQualified": "@error { Null check operator used on a null value }",
-                "isSynthetic": false,
                 "name": "name"
               }
             },
@@ -94,29 +79,13 @@
         "@toString": "var name = 'world';",
         "start": 11,
         "end": 30,
-        "semicolon": {
-          "start": 29,
-          "end": 30,
-          "type": "SEMICOLON",
-          "lexeme": ";"
-        },
-        "beginToken": {
-          "start": 11,
-          "end": 14,
-          "type": "VAR",
-          "lexeme": "var"
-        },
-        "endToken": {
-          "start": 29,
-          "end": 30,
-          "type": "SEMICOLON",
-          "lexeme": ";"
-        },
         "variables": {
           "@class": "VariableDeclarationList",
           "@toString": "var name = 'world'",
           "start": 11,
           "end": 29,
+          "documentationComment": null,
+          "metadata": [],
           "lateKeyword": null,
           "keyword": {
             "start": 11,
@@ -124,12 +93,15 @@
             "type": "VAR",
             "lexeme": "var"
           },
+          "type": null,
           "variables": [
             {
               "@class": "VariableDeclaration",
               "@toString": "name = 'world'",
               "start": 15,
               "end": 29,
+              "documentationComment": null,
+              "metadata": [],
               "name": {
                 "start": 15,
                 "end": 19,
@@ -142,20 +114,6 @@
                 "type": "EQ",
                 "lexeme": "="
               },
-              "hasInitializer": false,
-              "documentationComment": null,
-              "endToken": {
-                "start": 22,
-                "end": 29,
-                "type": "STRING",
-                "lexeme": "'world'"
-              },
-              "firstTokenAfterCommentAndMetadata": {
-                "start": 15,
-                "end": 19,
-                "type": "IDENTIFIER",
-                "lexeme": "name"
-              },
               "initializer": {
                 "@class": "SimpleStringLiteral",
                 "@toString": "'world'",
@@ -167,50 +125,16 @@
                   "type": "STRING",
                   "lexeme": "'world'"
                 },
-                "value": "world",
-                "beginToken": {
-                  "start": 22,
-                  "end": 29,
-                  "type": "STRING",
-                  "lexeme": "'world'"
-                },
-                "contentsEnd": 28,
-                "contentsOffset": 23,
-                "endToken": {
-                  "start": 22,
-                  "end": 29,
-                  "type": "STRING",
-                  "lexeme": "'world'"
-                },
-                "isMultiline": false,
-                "isRaw": false,
-                "isSingleQuoted": true,
-                "isSynthetic": false
-              },
-              "isConst": false,
-              "isFinal": false,
-              "isLate": false
+                "value": "world"
+              }
             }
-          ],
-          "endToken": {
-            "start": 22,
-            "end": 29,
-            "type": "STRING",
-            "lexeme": "'world'"
-          },
-          "firstTokenAfterCommentAndMetadata": {
-            "start": 11,
-            "end": 14,
-            "type": "VAR",
-            "lexeme": "var"
-          },
-          "isConst": false,
-          "isFinal": false,
-          "isLate": false,
-          "type": null,
-          "documentationComment": null,
-          "metadata": [],
-          "sortedCommentAndAnnotations": []
+          ]
+        },
+        "semicolon": {
+          "start": 29,
+          "end": 30,
+          "type": "SEMICOLON",
+          "lexeme": ";"
         }
       }
     ]

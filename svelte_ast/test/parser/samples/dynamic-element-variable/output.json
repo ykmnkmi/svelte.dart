@@ -24,21 +24,6 @@
             "type": "IDENTIFIER",
             "lexeme": "tag"
           },
-          "ancestorCascade": null,
-          "beginToken": {
-            "start": 22,
-            "end": 25,
-            "type": "IDENTIFIER",
-            "lexeme": "tag"
-          },
-          "endToken": {
-            "start": 22,
-            "end": 25,
-            "type": "IDENTIFIER",
-            "lexeme": "tag"
-          },
-          "isQualified": "@error { Null check operator used on a null value }",
-          "isSynthetic": false,
           "name": "tag"
         },
         "fragment": {
@@ -89,21 +74,6 @@
             "type": "IDENTIFIER",
             "lexeme": "tag"
           },
-          "ancestorCascade": null,
-          "beginToken": {
-            "start": 67,
-            "end": 70,
-            "type": "IDENTIFIER",
-            "lexeme": "tag"
-          },
-          "endToken": {
-            "start": 67,
-            "end": 70,
-            "type": "IDENTIFIER",
-            "lexeme": "tag"
-          },
-          "isQualified": "@error { Null check operator used on a null value }",
-          "isSynthetic": false,
           "name": "tag"
         },
         "fragment": {

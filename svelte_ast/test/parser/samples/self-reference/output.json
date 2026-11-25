@@ -17,24 +17,6 @@
           "@toString": "depth > 1",
           "start": 5,
           "end": 14,
-          "operator": {
-            "start": 11,
-            "end": 12,
-            "type": "GT",
-            "lexeme": ">"
-          },
-          "beginToken": {
-            "start": 5,
-            "end": 10,
-            "type": "IDENTIFIER",
-            "lexeme": "depth"
-          },
-          "endToken": {
-            "start": 13,
-            "end": 14,
-            "type": "INT",
-            "lexeme": "1"
-          },
           "leftOperand": {
             "@class": "SimpleIdentifier",
             "@toString": "depth",
@@ -46,22 +28,13 @@
               "type": "IDENTIFIER",
               "lexeme": "depth"
             },
-            "ancestorCascade": null,
-            "beginToken": {
-              "start": 5,
-              "end": 10,
-              "type": "IDENTIFIER",
-              "lexeme": "depth"
-            },
-            "endToken": {
-              "start": 5,
-              "end": 10,
-              "type": "IDENTIFIER",
-              "lexeme": "depth"
-            },
-            "isQualified": false,
-            "isSynthetic": false,
             "name": "depth"
+          },
+          "operator": {
+            "start": 11,
+            "end": 12,
+            "type": "GT",
+            "lexeme": ">"
           },
           "rightOperand": {
             "@class": "IntegerLiteral",
@@ -74,25 +47,8 @@
               "type": "INT",
               "lexeme": "1"
             },
-            "value": 1,
-            "beginToken": {
-              "start": 13,
-              "end": 14,
-              "type": "INT",
-              "lexeme": "1"
-            },
-            "endToken": {
-              "start": 13,
-              "end": 14,
-              "type": "INT",
-              "lexeme": "1"
-            },
-            "immediatelyNegated": false
-          },
-          "canBeConst": false,
-          "inConstantContext": false,
-          "isAssignable": false,
-          "unParenthesized": "@seen { self }"
+            "value": 1
+          }
         },
         "consequent": {
           "start": 15,
@@ -127,24 +83,6 @@
                         "@toString": "depth - 1",
                         "start": 39,
                         "end": 48,
-                        "operator": {
-                          "start": 45,
-                          "end": 46,
-                          "type": "MINUS",
-                          "lexeme": "-"
-                        },
-                        "beginToken": {
-                          "start": 39,
-                          "end": 44,
-                          "type": "IDENTIFIER",
-                          "lexeme": "depth"
-                        },
-                        "endToken": {
-                          "start": 47,
-                          "end": 48,
-                          "type": "INT",
-                          "lexeme": "1"
-                        },
                         "leftOperand": {
                           "@class": "SimpleIdentifier",
                           "@toString": "depth",
@@ -156,22 +94,13 @@
                             "type": "IDENTIFIER",
                             "lexeme": "depth"
                           },
-                          "ancestorCascade": null,
-                          "beginToken": {
-                            "start": 39,
-                            "end": 44,
-                            "type": "IDENTIFIER",
-                            "lexeme": "depth"
-                          },
-                          "endToken": {
-                            "start": 39,
-                            "end": 44,
-                            "type": "IDENTIFIER",
-                            "lexeme": "depth"
-                          },
-                          "isQualified": false,
-                          "isSynthetic": false,
                           "name": "depth"
+                        },
+                        "operator": {
+                          "start": 45,
+                          "end": 46,
+                          "type": "MINUS",
+                          "lexeme": "-"
                         },
                         "rightOperand": {
                           "@class": "IntegerLiteral",
@@ -184,25 +113,8 @@
                             "type": "INT",
                             "lexeme": "1"
                           },
-                          "value": 1,
-                          "beginToken": {
-                            "start": 47,
-                            "end": 48,
-                            "type": "INT",
-                            "lexeme": "1"
-                          },
-                          "endToken": {
-                            "start": 47,
-                            "end": 48,
-                            "type": "INT",
-                            "lexeme": "1"
-                          },
-                          "immediatelyNegated": false
-                        },
-                        "canBeConst": false,
-                        "inConstantContext": false,
-                        "isAssignable": false,
-                        "unParenthesized": "@seen { self }"
+                          "value": 1
+                        }
                       }
                     }
                   ],

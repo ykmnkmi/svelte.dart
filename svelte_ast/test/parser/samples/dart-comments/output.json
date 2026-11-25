@@ -30,213 +30,7 @@
               "@toString": "() {fn();}",
               "start": 633,
               "end": 732,
-              "wasFunctionTypeSupplied": false,
-              "beginToken": {
-                "start": 633,
-                "end": 634,
-                "type": "OPEN_PAREN",
-                "lexeme": "("
-              },
-              "body": {
-                "@class": "BlockFunctionBody",
-                "@toString": "{fn();}",
-                "start": 636,
-                "end": 732,
-                "keyword": null,
-                "star": null,
-                "beginToken": {
-                  "start": 636,
-                  "end": 637,
-                  "type": "OPEN_CURLY_BRACKET",
-                  "lexeme": "{"
-                },
-                "block": {
-                  "@class": "Block",
-                  "@toString": "{fn();}",
-                  "start": 636,
-                  "end": 732,
-                  "leftBracket": {
-                    "start": 636,
-                    "end": 637,
-                    "type": "OPEN_CURLY_BRACKET",
-                    "lexeme": "{"
-                  },
-                  "statements": [
-                    {
-                      "@class": "ExpressionStatement",
-                      "@toString": "fn();",
-                      "start": 668,
-                      "end": 673,
-                      "semicolon": {
-                        "start": 672,
-                        "end": 673,
-                        "type": "SEMICOLON",
-                        "lexeme": ";"
-                      },
-                      "beginToken": {
-                        "start": 668,
-                        "end": 670,
-                        "type": "IDENTIFIER",
-                        "lexeme": "fn"
-                      },
-                      "endToken": {
-                        "start": 672,
-                        "end": 673,
-                        "type": "SEMICOLON",
-                        "lexeme": ";"
-                      },
-                      "expression": {
-                        "@class": "MethodInvocation",
-                        "@toString": "fn()",
-                        "start": 668,
-                        "end": 672,
-                        "operator": null,
-                        "beginToken": {
-                          "start": 668,
-                          "end": 670,
-                          "type": "IDENTIFIER",
-                          "lexeme": "fn"
-                        },
-                        "endToken": {
-                          "start": 671,
-                          "end": 672,
-                          "type": "CLOSE_PAREN",
-                          "lexeme": ")"
-                        },
-                        "function": {
-                          "@class": "SimpleIdentifier",
-                          "@toString": "fn",
-                          "start": 668,
-                          "end": 670,
-                          "token": {
-                            "start": 668,
-                            "end": 670,
-                            "type": "IDENTIFIER",
-                            "lexeme": "fn"
-                          },
-                          "ancestorCascade": null,
-                          "beginToken": {
-                            "start": 668,
-                            "end": 670,
-                            "type": "IDENTIFIER",
-                            "lexeme": "fn"
-                          },
-                          "endToken": {
-                            "start": 668,
-                            "end": 670,
-                            "type": "IDENTIFIER",
-                            "lexeme": "fn"
-                          },
-                          "isQualified": false,
-                          "isSynthetic": false,
-                          "name": "fn"
-                        },
-                        "isCascaded": false,
-                        "isNullAware": false,
-                        "methodName": {
-                          "@class": "SimpleIdentifier",
-                          "@toString": "fn",
-                          "start": 668,
-                          "end": 670,
-                          "token": {
-                            "start": 668,
-                            "end": 670,
-                            "type": "IDENTIFIER",
-                            "lexeme": "fn"
-                          },
-                          "ancestorCascade": null,
-                          "beginToken": {
-                            "start": 668,
-                            "end": 670,
-                            "type": "IDENTIFIER",
-                            "lexeme": "fn"
-                          },
-                          "endToken": {
-                            "start": 668,
-                            "end": 670,
-                            "type": "IDENTIFIER",
-                            "lexeme": "fn"
-                          },
-                          "isQualified": false,
-                          "isSynthetic": false,
-                          "name": "fn"
-                        },
-                        "realTarget": null,
-                        "target": null,
-                        "argumentList": {
-                          "@class": "ArgumentList",
-                          "@toString": "()",
-                          "start": 670,
-                          "end": 672,
-                          "leftParenthesis": {
-                            "start": 670,
-                            "end": 671,
-                            "type": "OPEN_PAREN",
-                            "lexeme": "("
-                          },
-                          "arguments": [],
-                          "rightParenthesis": {
-                            "start": 671,
-                            "end": 672,
-                            "type": "CLOSE_PAREN",
-                            "lexeme": ")"
-                          },
-                          "beginToken": {
-                            "start": 670,
-                            "end": 671,
-                            "type": "OPEN_PAREN",
-                            "lexeme": "("
-                          },
-                          "endToken": {
-                            "start": 671,
-                            "end": 672,
-                            "type": "CLOSE_PAREN",
-                            "lexeme": ")"
-                          },
-                          "isSynthetic": false,
-                          "length": 2,
-                          "offset": 670
-                        },
-                        "typeArguments": null
-                      },
-                      "isSynthetic": false
-                    }
-                  ],
-                  "rightBracket": {
-                    "start": 731,
-                    "end": 732,
-                    "type": "CLOSE_CURLY_BRACKET",
-                    "lexeme": "}"
-                  },
-                  "beginToken": {
-                    "start": 636,
-                    "end": 637,
-                    "type": "OPEN_CURLY_BRACKET",
-                    "lexeme": "{"
-                  },
-                  "endToken": {
-                    "start": 731,
-                    "end": 732,
-                    "type": "CLOSE_CURLY_BRACKET",
-                    "lexeme": "}"
-                  }
-                },
-                "endToken": {
-                  "start": 731,
-                  "end": 732,
-                  "type": "CLOSE_CURLY_BRACKET",
-                  "lexeme": "}"
-                },
-                "isAsynchronous": false,
-                "isGenerator": false,
-                "isSynchronous": true
-              },
-              "endToken": {
-                "start": 731,
-                "end": 732,
-                "type": "CLOSE_CURLY_BRACKET",
-                "lexeme": "}"
-              },
+              "typeParameters": null,
               "parameters": {
                 "@class": "FormalParameterList",
                 "@toString": "()",
@@ -256,28 +50,89 @@
                   "end": 635,
                   "type": "CLOSE_PAREN",
                   "lexeme": ")"
-                },
-                "beginToken": {
-                  "start": 633,
-                  "end": 634,
-                  "type": "OPEN_PAREN",
-                  "lexeme": "("
-                },
-                "endToken": {
-                  "start": 634,
-                  "end": 635,
-                  "type": "CLOSE_PAREN",
-                  "lexeme": ")"
-                },
-                "isSynthetic": false,
-                "length": 2,
-                "offset": 633
+                }
               },
-              "typeParameters": null,
-              "canBeConst": false,
-              "inConstantContext": false,
-              "isAssignable": false,
-              "unParenthesized": "@seen { self }"
+              "body": {
+                "@class": "BlockFunctionBody",
+                "@toString": "{fn();}",
+                "start": 636,
+                "end": 732,
+                "keyword": null,
+                "star": null,
+                "block": {
+                  "@class": "Block",
+                  "@toString": "{fn();}",
+                  "start": 636,
+                  "end": 732,
+                  "leftBracket": {
+                    "start": 636,
+                    "end": 637,
+                    "type": "OPEN_CURLY_BRACKET",
+                    "lexeme": "{"
+                  },
+                  "statements": [
+                    {
+                      "@class": "ExpressionStatement",
+                      "@toString": "fn();",
+                      "start": 668,
+                      "end": 673,
+                      "expression": {
+                        "@class": "MethodInvocation",
+                        "@toString": "fn()",
+                        "start": 668,
+                        "end": 672,
+                        "target": null,
+                        "operator": null,
+                        "methodName": {
+                          "@class": "SimpleIdentifier",
+                          "@toString": "fn",
+                          "start": 668,
+                          "end": 670,
+                          "token": {
+                            "start": 668,
+                            "end": 670,
+                            "type": "IDENTIFIER",
+                            "lexeme": "fn"
+                          },
+                          "name": "fn"
+                        },
+                        "typeArguments": null,
+                        "argumentList": {
+                          "@class": "ArgumentList",
+                          "@toString": "()",
+                          "start": 670,
+                          "end": 672,
+                          "leftParenthesis": {
+                            "start": 670,
+                            "end": 671,
+                            "type": "OPEN_PAREN",
+                            "lexeme": "("
+                          },
+                          "arguments": [],
+                          "rightParenthesis": {
+                            "start": 671,
+                            "end": 672,
+                            "type": "CLOSE_PAREN",
+                            "lexeme": ")"
+                          }
+                        }
+                      },
+                      "semicolon": {
+                        "start": 672,
+                        "end": 673,
+                        "type": "SEMICOLON",
+                        "lexeme": ";"
+                      }
+                    }
+                  ],
+                  "rightBracket": {
+                    "start": 731,
+                    "end": 732,
+                    "type": "CLOSE_CURLY_BRACKET",
+                    "lexeme": "}"
+                  }
+                }
+              }
             },
             "modifiers": []
           }
@@ -337,29 +192,13 @@
         "@toString": "var a = 1;",
         "start": 34,
         "end": 44,
-        "semicolon": {
-          "start": 43,
-          "end": 44,
-          "type": "SEMICOLON",
-          "lexeme": ";"
-        },
-        "beginToken": {
-          "start": 34,
-          "end": 37,
-          "type": "VAR",
-          "lexeme": "var"
-        },
-        "endToken": {
-          "start": 43,
-          "end": 44,
-          "type": "SEMICOLON",
-          "lexeme": ";"
-        },
         "variables": {
           "@class": "VariableDeclarationList",
           "@toString": "var a = 1",
           "start": 34,
           "end": 43,
+          "documentationComment": null,
+          "metadata": [],
           "lateKeyword": null,
           "keyword": {
             "start": 34,
@@ -367,12 +206,15 @@
             "type": "VAR",
             "lexeme": "var"
           },
+          "type": null,
           "variables": [
             {
               "@class": "VariableDeclaration",
               "@toString": "a = 1",
               "start": 38,
               "end": 43,
+              "documentationComment": null,
+              "metadata": [],
               "name": {
                 "start": 38,
                 "end": 39,
@@ -385,20 +227,6 @@
                 "type": "EQ",
                 "lexeme": "="
               },
-              "hasInitializer": false,
-              "documentationComment": null,
-              "endToken": {
-                "start": 42,
-                "end": 43,
-                "type": "INT",
-                "lexeme": "1"
-              },
-              "firstTokenAfterCommentAndMetadata": {
-                "start": 38,
-                "end": 39,
-                "type": "IDENTIFIER",
-                "lexeme": "a"
-              },
               "initializer": {
                 "@class": "IntegerLiteral",
                 "@toString": "1",
@@ -410,45 +238,16 @@
                   "type": "INT",
                   "lexeme": "1"
                 },
-                "value": 1,
-                "beginToken": {
-                  "start": 42,
-                  "end": 43,
-                  "type": "INT",
-                  "lexeme": "1"
-                },
-                "endToken": {
-                  "start": 42,
-                  "end": 43,
-                  "type": "INT",
-                  "lexeme": "1"
-                },
-                "immediatelyNegated": false
-              },
-              "isConst": false,
-              "isFinal": false,
-              "isLate": false
+                "value": 1
+              }
             }
-          ],
-          "endToken": {
-            "start": 42,
-            "end": 43,
-            "type": "INT",
-            "lexeme": "1"
-          },
-          "firstTokenAfterCommentAndMetadata": {
-            "start": 34,
-            "end": 37,
-            "type": "VAR",
-            "lexeme": "var"
-          },
-          "isConst": false,
-          "isFinal": false,
-          "isLate": false,
-          "type": null,
-          "documentationComment": null,
-          "metadata": [],
-          "sortedCommentAndAnnotations": []
+          ]
+        },
+        "semicolon": {
+          "start": 43,
+          "end": 44,
+          "type": "SEMICOLON",
+          "lexeme": ";"
         }
       },
       {
@@ -456,29 +255,13 @@
         "@toString": "var b = 2;",
         "start": 69,
         "end": 79,
-        "semicolon": {
-          "start": 78,
-          "end": 79,
-          "type": "SEMICOLON",
-          "lexeme": ";"
-        },
-        "beginToken": {
-          "start": 69,
-          "end": 72,
-          "type": "VAR",
-          "lexeme": "var"
-        },
-        "endToken": {
-          "start": 78,
-          "end": 79,
-          "type": "SEMICOLON",
-          "lexeme": ";"
-        },
         "variables": {
           "@class": "VariableDeclarationList",
           "@toString": "var b = 2",
           "start": 69,
           "end": 78,
+          "documentationComment": null,
+          "metadata": [],
           "lateKeyword": null,
           "keyword": {
             "start": 69,
@@ -486,12 +269,15 @@
             "type": "VAR",
             "lexeme": "var"
           },
+          "type": null,
           "variables": [
             {
               "@class": "VariableDeclaration",
               "@toString": "b = 2",
               "start": 73,
               "end": 78,
+              "documentationComment": null,
+              "metadata": [],
               "name": {
                 "start": 73,
                 "end": 74,
@@ -504,20 +290,6 @@
                 "type": "EQ",
                 "lexeme": "="
               },
-              "hasInitializer": false,
-              "documentationComment": null,
-              "endToken": {
-                "start": 77,
-                "end": 78,
-                "type": "INT",
-                "lexeme": "2"
-              },
-              "firstTokenAfterCommentAndMetadata": {
-                "start": 73,
-                "end": 74,
-                "type": "IDENTIFIER",
-                "lexeme": "b"
-              },
               "initializer": {
                 "@class": "IntegerLiteral",
                 "@toString": "2",
@@ -529,45 +301,16 @@
                   "type": "INT",
                   "lexeme": "2"
                 },
-                "value": 2,
-                "beginToken": {
-                  "start": 77,
-                  "end": 78,
-                  "type": "INT",
-                  "lexeme": "2"
-                },
-                "endToken": {
-                  "start": 77,
-                  "end": 78,
-                  "type": "INT",
-                  "lexeme": "2"
-                },
-                "immediatelyNegated": false
-              },
-              "isConst": false,
-              "isFinal": false,
-              "isLate": false
+                "value": 2
+              }
             }
-          ],
-          "endToken": {
-            "start": 77,
-            "end": 78,
-            "type": "INT",
-            "lexeme": "2"
-          },
-          "firstTokenAfterCommentAndMetadata": {
-            "start": 69,
-            "end": 72,
-            "type": "VAR",
-            "lexeme": "var"
-          },
-          "isConst": false,
-          "isFinal": false,
-          "isLate": false,
-          "type": null,
-          "documentationComment": null,
-          "metadata": [],
-          "sortedCommentAndAnnotations": []
+          ]
+        },
+        "semicolon": {
+          "start": 78,
+          "end": 79,
+          "type": "SEMICOLON",
+          "lexeme": ";"
         }
       },
       {
@@ -575,25 +318,30 @@
         "@toString": "void asd() {foo; bar;}",
         "start": 102,
         "end": 319,
-        "beginToken": {
-          "start": 102,
-          "end": 106,
-          "type": "VOID",
-          "lexeme": "void"
-        },
-        "endToken": {
-          "start": 318,
-          "end": 319,
-          "type": "CLOSE_CURLY_BRACKET",
-          "lexeme": "}"
-        },
         "functionDeclaration": {
           "@class": "FunctionDeclaration",
           "@toString": "void asd() {foo; bar;}",
           "start": 102,
           "end": 319,
+          "documentationComment": null,
+          "metadata": [],
           "augmentKeyword": null,
           "externalKeyword": null,
+          "returnType": {
+            "@class": "NamedType",
+            "@toString": "void",
+            "start": 102,
+            "end": 106,
+            "importPrefix": null,
+            "name": {
+              "start": 102,
+              "end": 106,
+              "type": "VOID",
+              "lexeme": "void"
+            },
+            "typeArguments": null,
+            "question": null
+          },
           "propertyKeyword": null,
           "name": {
             "start": 107,
@@ -601,197 +349,12 @@
             "type": "IDENTIFIER",
             "lexeme": "asd"
           },
-          "endToken": {
-            "start": 318,
-            "end": 319,
-            "type": "CLOSE_CURLY_BRACKET",
-            "lexeme": "}"
-          },
-          "firstTokenAfterCommentAndMetadata": {
-            "start": 102,
-            "end": 106,
-            "type": "VOID",
-            "lexeme": "void"
-          },
           "functionExpression": {
             "@class": "FunctionExpression",
             "@toString": "() {foo; bar;}",
             "start": 110,
             "end": 319,
-            "wasFunctionTypeSupplied": false,
-            "beginToken": {
-              "start": 110,
-              "end": 111,
-              "type": "OPEN_PAREN",
-              "lexeme": "("
-            },
-            "body": {
-              "@class": "BlockFunctionBody",
-              "@toString": "{foo; bar;}",
-              "start": 113,
-              "end": 319,
-              "keyword": null,
-              "star": null,
-              "beginToken": {
-                "start": 113,
-                "end": 114,
-                "type": "OPEN_CURLY_BRACKET",
-                "lexeme": "{"
-              },
-              "block": {
-                "@class": "Block",
-                "@toString": "{foo; bar;}",
-                "start": 113,
-                "end": 319,
-                "leftBracket": {
-                  "start": 113,
-                  "end": 114,
-                  "type": "OPEN_CURLY_BRACKET",
-                  "lexeme": "{"
-                },
-                "statements": [
-                  {
-                    "@class": "ExpressionStatement",
-                    "@toString": "foo;",
-                    "start": 119,
-                    "end": 123,
-                    "semicolon": {
-                      "start": 122,
-                      "end": 123,
-                      "type": "SEMICOLON",
-                      "lexeme": ";"
-                    },
-                    "beginToken": {
-                      "start": 119,
-                      "end": 122,
-                      "type": "IDENTIFIER",
-                      "lexeme": "foo"
-                    },
-                    "endToken": {
-                      "start": 122,
-                      "end": 123,
-                      "type": "SEMICOLON",
-                      "lexeme": ";"
-                    },
-                    "expression": {
-                      "@class": "SimpleIdentifier",
-                      "@toString": "foo",
-                      "start": 119,
-                      "end": 122,
-                      "token": {
-                        "start": 119,
-                        "end": 122,
-                        "type": "IDENTIFIER",
-                        "lexeme": "foo"
-                      },
-                      "ancestorCascade": null,
-                      "beginToken": {
-                        "start": 119,
-                        "end": 122,
-                        "type": "IDENTIFIER",
-                        "lexeme": "foo"
-                      },
-                      "endToken": {
-                        "start": 119,
-                        "end": 122,
-                        "type": "IDENTIFIER",
-                        "lexeme": "foo"
-                      },
-                      "isQualified": false,
-                      "isSynthetic": false,
-                      "name": "foo"
-                    },
-                    "isSynthetic": false
-                  },
-                  {
-                    "@class": "ExpressionStatement",
-                    "@toString": "bar;",
-                    "start": 224,
-                    "end": 228,
-                    "semicolon": {
-                      "start": 227,
-                      "end": 228,
-                      "type": "SEMICOLON",
-                      "lexeme": ";"
-                    },
-                    "beginToken": {
-                      "start": 224,
-                      "end": 227,
-                      "type": "IDENTIFIER",
-                      "lexeme": "bar"
-                    },
-                    "endToken": {
-                      "start": 227,
-                      "end": 228,
-                      "type": "SEMICOLON",
-                      "lexeme": ";"
-                    },
-                    "expression": {
-                      "@class": "SimpleIdentifier",
-                      "@toString": "bar",
-                      "start": 224,
-                      "end": 227,
-                      "token": {
-                        "start": 224,
-                        "end": 227,
-                        "type": "IDENTIFIER",
-                        "lexeme": "bar"
-                      },
-                      "ancestorCascade": null,
-                      "beginToken": {
-                        "start": 224,
-                        "end": 227,
-                        "type": "IDENTIFIER",
-                        "lexeme": "bar"
-                      },
-                      "endToken": {
-                        "start": 224,
-                        "end": 227,
-                        "type": "IDENTIFIER",
-                        "lexeme": "bar"
-                      },
-                      "isQualified": false,
-                      "isSynthetic": false,
-                      "name": "bar"
-                    },
-                    "isSynthetic": false
-                  }
-                ],
-                "rightBracket": {
-                  "start": 318,
-                  "end": 319,
-                  "type": "CLOSE_CURLY_BRACKET",
-                  "lexeme": "}"
-                },
-                "beginToken": {
-                  "start": 113,
-                  "end": 114,
-                  "type": "OPEN_CURLY_BRACKET",
-                  "lexeme": "{"
-                },
-                "endToken": {
-                  "start": 318,
-                  "end": 319,
-                  "type": "CLOSE_CURLY_BRACKET",
-                  "lexeme": "}"
-                }
-              },
-              "endToken": {
-                "start": 318,
-                "end": 319,
-                "type": "CLOSE_CURLY_BRACKET",
-                "lexeme": "}"
-              },
-              "isAsynchronous": false,
-              "isGenerator": false,
-              "isSynchronous": true
-            },
-            "endToken": {
-              "start": 318,
-              "end": 319,
-              "type": "CLOSE_CURLY_BRACKET",
-              "lexeme": "}"
-            },
+            "typeParameters": null,
             "parameters": {
               "@class": "FormalParameterList",
               "@toString": "()",
@@ -811,60 +374,86 @@
                 "end": 112,
                 "type": "CLOSE_PAREN",
                 "lexeme": ")"
-              },
-              "beginToken": {
-                "start": 110,
-                "end": 111,
-                "type": "OPEN_PAREN",
-                "lexeme": "("
-              },
-              "endToken": {
-                "start": 111,
-                "end": 112,
-                "type": "CLOSE_PAREN",
-                "lexeme": ")"
-              },
-              "isSynthetic": false,
-              "length": 2,
-              "offset": 110
+              }
             },
-            "typeParameters": null,
-            "canBeConst": false,
-            "inConstantContext": false,
-            "isAssignable": false,
-            "unParenthesized": "@seen"
-          },
-          "isComplete": true,
-          "isGetter": false,
-          "isSetter": false,
-          "returnType": {
-            "@class": "NamedType",
-            "@toString": "void",
-            "start": 102,
-            "end": 106,
-            "name": {
-              "start": 102,
-              "end": 106,
-              "type": "VOID",
-              "lexeme": "void"
-            },
-            "question": null,
-            "beginToken": {
-              "start": 102,
-              "end": 106,
-              "type": "VOID",
-              "lexeme": "void"
-            },
-            "endToken": {
-              "start": 102,
-              "end": 106,
-              "type": "VOID",
-              "lexeme": "void"
-            },
-            "importPrefix": null,
-            "isDeferred": false,
-            "isSynthetic": false,
-            "typeArguments": null
+            "body": {
+              "@class": "BlockFunctionBody",
+              "@toString": "{foo; bar;}",
+              "start": 113,
+              "end": 319,
+              "keyword": null,
+              "star": null,
+              "block": {
+                "@class": "Block",
+                "@toString": "{foo; bar;}",
+                "start": 113,
+                "end": 319,
+                "leftBracket": {
+                  "start": 113,
+                  "end": 114,
+                  "type": "OPEN_CURLY_BRACKET",
+                  "lexeme": "{"
+                },
+                "statements": [
+                  {
+                    "@class": "ExpressionStatement",
+                    "@toString": "foo;",
+                    "start": 119,
+                    "end": 123,
+                    "expression": {
+                      "@class": "SimpleIdentifier",
+                      "@toString": "foo",
+                      "start": 119,
+                      "end": 122,
+                      "token": {
+                        "start": 119,
+                        "end": 122,
+                        "type": "IDENTIFIER",
+                        "lexeme": "foo"
+                      },
+                      "name": "foo"
+                    },
+                    "semicolon": {
+                      "start": 122,
+                      "end": 123,
+                      "type": "SEMICOLON",
+                      "lexeme": ";"
+                    }
+                  },
+                  {
+                    "@class": "ExpressionStatement",
+                    "@toString": "bar;",
+                    "start": 224,
+                    "end": 228,
+                    "expression": {
+                      "@class": "SimpleIdentifier",
+                      "@toString": "bar",
+                      "start": 224,
+                      "end": 227,
+                      "token": {
+                        "start": 224,
+                        "end": 227,
+                        "type": "IDENTIFIER",
+                        "lexeme": "bar"
+                      },
+                      "name": "bar"
+                    },
+                    "semicolon": {
+                      "start": 227,
+                      "end": 228,
+                      "type": "SEMICOLON",
+                      "lexeme": ";"
+                    }
+                  }
+                ],
+                "rightBracket": {
+                  "start": 318,
+                  "end": 319,
+                  "type": "CLOSE_CURLY_BRACKET",
+                  "lexeme": "}"
+                }
+              }
+            }
           }
         }
       },
@@ -873,29 +462,13 @@
         "@toString": "var array = <int>[1];",
         "start": 323,
         "end": 454,
-        "semicolon": {
-          "start": 453,
-          "end": 454,
-          "type": "SEMICOLON",
-          "lexeme": ";"
-        },
-        "beginToken": {
-          "start": 323,
-          "end": 326,
-          "type": "VAR",
-          "lexeme": "var"
-        },
-        "endToken": {
-          "start": 453,
-          "end": 454,
-          "type": "SEMICOLON",
-          "lexeme": ";"
-        },
         "variables": {
           "@class": "VariableDeclarationList",
           "@toString": "var array = <int>[1]",
           "start": 323,
           "end": 453,
+          "documentationComment": null,
+          "metadata": [],
           "lateKeyword": null,
           "keyword": {
             "start": 323,
@@ -903,12 +476,15 @@
             "type": "VAR",
             "lexeme": "var"
           },
+          "type": null,
           "variables": [
             {
               "@class": "VariableDeclaration",
               "@toString": "array = <int>[1]",
               "start": 327,
               "end": 453,
+              "documentationComment": null,
+              "metadata": [],
               "name": {
                 "start": 327,
                 "end": 332,
@@ -921,25 +497,47 @@
                 "type": "EQ",
                 "lexeme": "="
               },
-              "hasInitializer": false,
-              "documentationComment": null,
-              "endToken": {
-                "start": 452,
-                "end": 453,
-                "type": "CLOSE_SQUARE_BRACKET",
-                "lexeme": "]"
-              },
-              "firstTokenAfterCommentAndMetadata": {
-                "start": 327,
-                "end": 332,
-                "type": "IDENTIFIER",
-                "lexeme": "array"
-              },
               "initializer": {
                 "@class": "ListLiteral",
                 "@toString": "<int>[1]",
                 "start": 335,
                 "end": 453,
+                "constKeyword": null,
+                "typeArguments": {
+                  "@class": "TypeArgumentList",
+                  "@toString": "<int>",
+                  "start": 335,
+                  "end": 340,
+                  "leftBracket": {
+                    "start": 335,
+                    "end": 336,
+                    "type": "LT",
+                    "lexeme": "<"
+                  },
+                  "arguments": [
+                    {
+                      "@class": "NamedType",
+                      "@toString": "int",
+                      "start": 336,
+                      "end": 339,
+                      "importPrefix": null,
+                      "name": {
+                        "start": 336,
+                        "end": 339,
+                        "type": "IDENTIFIER",
+                        "lexeme": "int"
+                      },
+                      "typeArguments": null,
+                      "question": null
+                    }
+                  ],
+                  "rightBracket": {
+                    "start": 339,
+                    "end": 340,
+                    "type": "GT",
+                    "lexeme": ">"
+                  }
+                },
                 "leftBracket": {
                   "start": 340,
                   "end": 341,
@@ -958,20 +556,7 @@
                       "type": "INT",
                       "lexeme": "1"
                     },
-                    "value": 1,
-                    "beginToken": {
-                      "start": 396,
-                      "end": 397,
-                      "type": "INT",
-                      "lexeme": "1"
-                    },
-                    "endToken": {
-                      "start": 396,
-                      "end": 397,
-                      "type": "INT",
-                      "lexeme": "1"
-                    },
-                    "immediatelyNegated": false
+                    "value": 1
                   }
                 ],
                 "rightBracket": {
@@ -979,110 +564,16 @@
                   "end": 453,
                   "type": "CLOSE_SQUARE_BRACKET",
                   "lexeme": "]"
-                },
-                "beginToken": {
-                  "start": 335,
-                  "end": 336,
-                  "type": "LT",
-                  "lexeme": "<"
-                },
-                "endToken": {
-                  "start": 452,
-                  "end": 453,
-                  "type": "CLOSE_SQUARE_BRACKET",
-                  "lexeme": "]"
-                },
-                "constKeyword": null,
-                "isConst": false,
-                "typeArguments": {
-                  "@class": "TypeArgumentList",
-                  "@toString": "<int>",
-                  "start": 335,
-                  "end": 340,
-                  "leftBracket": {
-                    "start": 335,
-                    "end": 336,
-                    "type": "LT",
-                    "lexeme": "<"
-                  },
-                  "arguments": [
-                    {
-                      "@class": "NamedType",
-                      "@toString": "int",
-                      "start": 336,
-                      "end": 339,
-                      "name": {
-                        "start": 336,
-                        "end": 339,
-                        "type": "IDENTIFIER",
-                        "lexeme": "int"
-                      },
-                      "question": null,
-                      "beginToken": {
-                        "start": 336,
-                        "end": 339,
-                        "type": "IDENTIFIER",
-                        "lexeme": "int"
-                      },
-                      "endToken": {
-                        "start": 336,
-                        "end": 339,
-                        "type": "IDENTIFIER",
-                        "lexeme": "int"
-                      },
-                      "importPrefix": null,
-                      "isDeferred": false,
-                      "isSynthetic": false,
-                      "typeArguments": null
-                    }
-                  ],
-                  "rightBracket": {
-                    "start": 339,
-                    "end": 340,
-                    "type": "GT",
-                    "lexeme": ">"
-                  },
-                  "beginToken": {
-                    "start": 335,
-                    "end": 336,
-                    "type": "LT",
-                    "lexeme": "<"
-                  },
-                  "endToken": {
-                    "start": 339,
-                    "end": 340,
-                    "type": "GT",
-                    "lexeme": ">"
-                  },
-                  "isSynthetic": false,
-                  "length": 5,
-                  "offset": 335
                 }
-              },
-              "isConst": false,
-              "isFinal": false,
-              "isLate": false
+              }
             }
-          ],
-          "endToken": {
-            "start": 452,
-            "end": 453,
-            "type": "CLOSE_SQUARE_BRACKET",
-            "lexeme": "]"
-          },
-          "firstTokenAfterCommentAndMetadata": {
-            "start": 323,
-            "end": 326,
-            "type": "VAR",
-            "lexeme": "var"
-          },
-          "isConst": false,
-          "isFinal": false,
-          "isLate": false,
-          "type": null,
-          "documentationComment": null,
-          "metadata": [],
-          "sortedCommentAndAnnotations": []
+          ]
+        },
+        "semicolon": {
+          "start": 453,
+          "end": 454,
+          "type": "SEMICOLON",
+          "lexeme": ";"
         }
       },
       {
@@ -1090,29 +581,13 @@
         "@toString": "var object = (a: 1);",
         "start": 458,
         "end": 588,
-        "semicolon": {
-          "start": 587,
-          "end": 588,
-          "type": "SEMICOLON",
-          "lexeme": ";"
-        },
-        "beginToken": {
-          "start": 458,
-          "end": 461,
-          "type": "VAR",
-          "lexeme": "var"
-        },
-        "endToken": {
-          "start": 587,
-          "end": 588,
-          "type": "SEMICOLON",
-          "lexeme": ";"
-        },
         "variables": {
           "@class": "VariableDeclarationList",
           "@toString": "var object = (a: 1)",
           "start": 458,
           "end": 587,
+          "documentationComment": null,
+          "metadata": [],
           "lateKeyword": null,
           "keyword": {
             "start": 458,
@@ -1120,12 +595,15 @@
             "type": "VAR",
             "lexeme": "var"
           },
+          "type": null,
           "variables": [
             {
               "@class": "VariableDeclaration",
               "@toString": "object = (a: 1)",
               "start": 462,
               "end": 587,
+              "documentationComment": null,
+              "metadata": [],
               "name": {
                 "start": 462,
                 "end": 468,
@@ -1137,20 +615,6 @@
                 "end": 470,
                 "type": "EQ",
                 "lexeme": "="
-              },
-              "hasInitializer": false,
-              "documentationComment": null,
-              "endToken": {
-                "start": 586,
-                "end": 587,
-                "type": "CLOSE_PAREN",
-                "lexeme": ")"
-              },
-              "firstTokenAfterCommentAndMetadata": {
-                "start": 462,
-                "end": 468,
-                "type": "IDENTIFIER",
-                "lexeme": "object"
               },
               "initializer": {
                 "@class": "RecordLiteral",
@@ -1182,18 +646,6 @@
                       "type": "COLON",
                       "lexeme": ":"
                     },
-                    "beginToken": {
-                      "start": 527,
-                      "end": 528,
-                      "type": "IDENTIFIER",
-                      "lexeme": "a"
-                    },
-                    "endToken": {
-                      "start": 530,
-                      "end": 531,
-                      "type": "INT",
-                      "lexeme": "1"
-                    },
                     "fieldExpression": {
                       "@class": "IntegerLiteral",
                       "@toString": "1",
@@ -1205,20 +657,7 @@
                         "type": "INT",
                         "lexeme": "1"
                       },
-                      "value": 1,
-                      "beginToken": {
-                        "start": 530,
-                        "end": 531,
-                        "type": "INT",
-                        "lexeme": "1"
-                      },
-                      "endToken": {
-                        "start": 530,
-                        "end": 531,
-                        "type": "INT",
-                        "lexeme": "1"
-                      },
-                      "immediatelyNegated": false
+                      "value": 1
                     }
                   }
                 ],
@@ -1227,45 +666,16 @@
                   "end": 587,
                   "type": "CLOSE_PAREN",
                   "lexeme": ")"
-                },
-                "beginToken": {
-                  "start": 471,
-                  "end": 472,
-                  "type": "OPEN_PAREN",
-                  "lexeme": "("
-                },
-                "endToken": {
-                  "start": 586,
-                  "end": 587,
-                  "type": "CLOSE_PAREN",
-                  "lexeme": ")"
-                },
-                "isConst": false
-              },
-              "isConst": false,
-              "isFinal": false,
-              "isLate": false
+                }
+              }
             }
-          ],
-          "endToken": {
-            "start": 586,
-            "end": 587,
-            "type": "CLOSE_PAREN",
-            "lexeme": ")"
-          },
-          "firstTokenAfterCommentAndMetadata": {
-            "start": 458,
-            "end": 461,
-            "type": "VAR",
-            "lexeme": "var"
-          },
-          "isConst": false,
-          "isFinal": false,
-          "isLate": false,
-          "type": null,
-          "documentationComment": null,
-          "metadata": [],
-          "sortedCommentAndAnnotations": []
+          ]
+        },
+        "semicolon": {
+          "start": 587,
+          "end": 588,
+          "type": "SEMICOLON",
+          "lexeme": ";"
         }
       }
     ]

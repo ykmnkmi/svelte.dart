@@ -78,13 +78,11 @@
                     "@class": "ElementSelector",
                     "@toString": "h1",
                     "start": 54,
-                    "end": 56
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 56,
+                    "name": "h1",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -97,6 +95,7 @@
                     "@toString": ":nth-of-type",
                     "start": 56,
                     "end": 69,
+                    "name": "nth-of-type",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -107,70 +106,37 @@
                           "@class": "NumberTerm",
                           "@toString": "Instance of 'NumberTerm'",
                           "start": 69,
-                          "end": 70
+                          "end": 70,
+                          "text": "2",
+                          "value": 2
                         },
                         {
                           "@class": "LiteralTerm",
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 69,
                           "end": 71,
-                          "text": "n"
+                          "text": "n",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "n",
+                            "start": 70,
+                            "end": 71,
+                            "name": "n"
+                          }
                         },
                         {
                           "@class": "NumberTerm",
                           "@toString": "Instance of 'NumberTerm'",
                           "start": 69,
-                          "end": 73
+                          "end": 73,
+                          "text": "+1",
+                          "value": 1
                         }
-                      ],
-                      "span": {
-                        "start": 69,
-                        "end": 73,
-                        "lexeme": "2n+1"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 69,
-                      "end": 73,
-                      "expressions": [
-                        {
-                          "@class": "NumberTerm",
-                          "@toString": "Instance of 'NumberTerm'",
-                          "start": 69,
-                          "end": 70
-                        },
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 69,
-                          "end": 71,
-                          "text": "n"
-                        },
-                        {
-                          "@class": "NumberTerm",
-                          "@toString": "Instance of 'NumberTerm'",
-                          "start": 69,
-                          "end": 73
-                        }
-                      ],
-                      "span": {
-                        "start": 69,
-                        "end": 73,
-                        "lexeme": "2n+1"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -185,6 +151,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 84,
               "end": 99,
+              "property": "background",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -195,27 +162,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 96,
-                    "end": 99
+                    "end": 99,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "background",
-              "hasDartStyle": false,
-              "span": {
-                "start": 84,
-                "end": 99,
-                "lexeme": "background: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 74,
-            "end": 106,
-            "lexeme": "{\n        background: red;\n    }"
-          }
+          ]
         }
       },
       {
@@ -245,13 +202,11 @@
                     "@class": "ElementSelector",
                     "@toString": "h1",
                     "start": 111,
-                    "end": 113
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 113,
+                    "name": "h1",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -264,6 +219,7 @@
                     "@toString": ":nth-child",
                     "start": 113,
                     "end": 124,
+                    "name": "nth-child",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -281,7 +237,14 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 124,
                           "end": 126,
-                          "text": "n"
+                          "text": "n",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "n",
+                            "start": 125,
+                            "end": 126,
+                            "name": "n"
+                          }
                         },
                         {
                           "@class": "OperatorPlus",
@@ -293,88 +256,41 @@
                           "@class": "NumberTerm",
                           "@toString": "Instance of 'NumberTerm'",
                           "start": 127,
-                          "end": 130
+                          "end": 130,
+                          "text": "3",
+                          "value": 3
                         },
                         {
                           "@class": "LiteralTerm",
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 127,
                           "end": 133,
-                          "text": "of"
+                          "text": "of",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "of",
+                            "start": 131,
+                            "end": 133,
+                            "name": "of"
+                          }
                         },
                         {
                           "@class": "LiteralTerm",
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 127,
                           "end": 136,
-                          "text": "li"
+                          "text": "li",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "li",
+                            "start": 134,
+                            "end": 136,
+                            "name": "li"
+                          }
                         }
-                      ],
-                      "span": {
-                        "start": 127,
-                        "end": 136,
-                        "lexeme": "+ 3 of li"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 127,
-                      "end": 136,
-                      "expressions": [
-                        {
-                          "@class": "OperatorMinus",
-                          "@toString": "Instance of 'OperatorMinus'",
-                          "start": 124,
-                          "end": 125
-                        },
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 124,
-                          "end": 126,
-                          "text": "n"
-                        },
-                        {
-                          "@class": "OperatorPlus",
-                          "@toString": "Instance of 'OperatorPlus'",
-                          "start": 127,
-                          "end": 128
-                        },
-                        {
-                          "@class": "NumberTerm",
-                          "@toString": "Instance of 'NumberTerm'",
-                          "start": 127,
-                          "end": 130
-                        },
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 127,
-                          "end": 133,
-                          "text": "of"
-                        },
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 127,
-                          "end": 136,
-                          "text": "li"
-                        }
-                      ],
-                      "span": {
-                        "start": 127,
-                        "end": 136,
-                        "lexeme": "+ 3 of li"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -386,16 +302,13 @@
                     "@class": "ElementSelector",
                     "@toString": "important",
                     "start": 137,
-                    "end": 146
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 146,
+                    "name": "important",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 }
-              ],
-              "length": 3
+              ]
             }
           ]
         },
@@ -404,12 +317,7 @@
           "@toString": "Instance of 'DeclarationGroup'",
           "start": 146,
           "end": 149,
-          "declarations": [],
-          "span": {
-            "start": 146,
-            "end": 149,
-            "lexeme": ") {"
-          }
+          "declarations": []
         }
       },
       {
@@ -439,13 +347,11 @@
                     "@class": "ElementSelector",
                     "@toString": "background",
                     "start": 158,
-                    "end": 168
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 168,
+                    "name": "background",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -457,16 +363,11 @@
                     "@class": "PseudoClassSelector",
                     "@toString": ":red",
                     "start": 168,
-                    "end": 173
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 173,
+                    "name": "red"
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -475,12 +376,7 @@
           "@toString": "Instance of 'DeclarationGroup'",
           "start": 173,
           "end": 180,
-          "declarations": [],
-          "span": {
-            "start": 173,
-            "end": 180,
-            "lexeme": ";\n    }"
-          }
+          "declarations": []
         }
       },
       {
@@ -510,13 +406,11 @@
                     "@class": "ElementSelector",
                     "@toString": "h1",
                     "start": 185,
-                    "end": 187
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 187,
+                    "name": "h1",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -529,6 +423,7 @@
                     "@toString": ":nth-child",
                     "start": 187,
                     "end": 198,
+                    "name": "nth-child",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -539,44 +434,15 @@
                           "@class": "NumberTerm",
                           "@toString": "Instance of 'NumberTerm'",
                           "start": 198,
-                          "end": 199
+                          "end": 199,
+                          "text": "1",
+                          "value": 1
                         }
-                      ],
-                      "span": {
-                        "start": 198,
-                        "end": 199,
-                        "lexeme": "1"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 198,
-                      "end": 199,
-                      "expressions": [
-                        {
-                          "@class": "NumberTerm",
-                          "@toString": "Instance of 'NumberTerm'",
-                          "start": 198,
-                          "end": 199
-                        }
-                      ],
-                      "span": {
-                        "start": 198,
-                        "end": 199,
-                        "lexeme": "1"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -591,6 +457,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 211,
               "end": 226,
+              "property": "background",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -601,27 +468,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 223,
-                    "end": 226
+                    "end": 226,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "background",
-              "hasDartStyle": false,
-              "span": {
-                "start": 211,
-                "end": 226,
-                "lexeme": "background: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 201,
-            "end": 233,
-            "lexeme": "{\n        background: red;\n    }"
-          }
+          ]
         }
       },
       {
@@ -651,13 +508,11 @@
                     "@class": "ElementSelector",
                     "@toString": "h1",
                     "start": 238,
-                    "end": 240
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 240,
+                    "name": "h1",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -670,6 +525,7 @@
                     "@toString": ":nth-child",
                     "start": 240,
                     "end": 251,
+                    "name": "nth-child",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -681,45 +537,20 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 251,
                           "end": 252,
-                          "text": "p"
+                          "text": "p",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "p",
+                            "start": 251,
+                            "end": 252,
+                            "name": "p"
+                          }
                         }
-                      ],
-                      "span": {
-                        "start": 251,
-                        "end": 252,
-                        "lexeme": "p"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 251,
-                      "end": 252,
-                      "expressions": [
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 251,
-                          "end": 252,
-                          "text": "p"
-                        }
-                      ],
-                      "span": {
-                        "start": 251,
-                        "end": 252,
-                        "lexeme": "p"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -734,6 +565,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 264,
               "end": 279,
+              "property": "background",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -744,27 +576,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 276,
-                    "end": 279
+                    "end": 279,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "background",
-              "hasDartStyle": false,
-              "span": {
-                "start": 264,
-                "end": 279,
-                "lexeme": "background: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 254,
-            "end": 286,
-            "lexeme": "{\n        background: red;\n    }"
-          }
+          ]
         }
       },
       {
@@ -794,13 +616,11 @@
                     "@class": "ElementSelector",
                     "@toString": "h1",
                     "start": 291,
-                    "end": 293
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 293,
+                    "name": "h1",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -813,6 +633,7 @@
                     "@toString": ":nth-child",
                     "start": 293,
                     "end": 304,
+                    "name": "nth-child",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -824,57 +645,28 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 304,
                           "end": 305,
-                          "text": "n"
+                          "text": "n",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "n",
+                            "start": 304,
+                            "end": 305,
+                            "name": "n"
+                          }
                         },
                         {
                           "@class": "NumberTerm",
                           "@toString": "Instance of 'NumberTerm'",
                           "start": 304,
-                          "end": 307
+                          "end": 307,
+                          "text": "+7",
+                          "value": 7
                         }
-                      ],
-                      "span": {
-                        "start": 304,
-                        "end": 307,
-                        "lexeme": "n+7"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 304,
-                      "end": 307,
-                      "expressions": [
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 304,
-                          "end": 305,
-                          "text": "n"
-                        },
-                        {
-                          "@class": "NumberTerm",
-                          "@toString": "Instance of 'NumberTerm'",
-                          "start": 304,
-                          "end": 307
-                        }
-                      ],
-                      "span": {
-                        "start": 304,
-                        "end": 307,
-                        "lexeme": "n+7"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -889,6 +681,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 319,
               "end": 334,
+              "property": "background",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -899,27 +692,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 331,
-                    "end": 334
+                    "end": 334,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "background",
-              "hasDartStyle": false,
-              "span": {
-                "start": 319,
-                "end": 334,
-                "lexeme": "background: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 309,
-            "end": 341,
-            "lexeme": "{\n        background: red;\n    }"
-          }
+          ]
         }
       },
       {
@@ -949,13 +732,11 @@
                     "@class": "ElementSelector",
                     "@toString": "h1",
                     "start": 346,
-                    "end": 348
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 348,
+                    "name": "h1",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -968,6 +749,7 @@
                     "@toString": ":nth-child",
                     "start": 348,
                     "end": 359,
+                    "name": "nth-child",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -979,45 +761,20 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 359,
                           "end": 363,
-                          "text": "even"
+                          "text": "even",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "even",
+                            "start": 359,
+                            "end": 363,
+                            "name": "even"
+                          }
                         }
-                      ],
-                      "span": {
-                        "start": 359,
-                        "end": 363,
-                        "lexeme": "even"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 359,
-                      "end": 363,
-                      "expressions": [
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 359,
-                          "end": 363,
-                          "text": "even"
-                        }
-                      ],
-                      "span": {
-                        "start": 359,
-                        "end": 363,
-                        "lexeme": "even"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -1032,6 +789,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 375,
               "end": 390,
+              "property": "background",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -1042,27 +800,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 387,
-                    "end": 390
+                    "end": 390,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "background",
-              "hasDartStyle": false,
-              "span": {
-                "start": 375,
-                "end": 390,
-                "lexeme": "background: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 365,
-            "end": 397,
-            "lexeme": "{\n        background: red;\n    }"
-          }
+          ]
         }
       },
       {
@@ -1092,13 +840,11 @@
                     "@class": "ElementSelector",
                     "@toString": "h1",
                     "start": 402,
-                    "end": 404
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 404,
+                    "name": "h1",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -1111,6 +857,7 @@
                     "@toString": ":nth-child",
                     "start": 404,
                     "end": 415,
+                    "name": "nth-child",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -1122,45 +869,20 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 415,
                           "end": 418,
-                          "text": "odd"
+                          "text": "odd",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "odd",
+                            "start": 415,
+                            "end": 418,
+                            "name": "odd"
+                          }
                         }
-                      ],
-                      "span": {
-                        "start": 415,
-                        "end": 418,
-                        "lexeme": "odd"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 415,
-                      "end": 418,
-                      "expressions": [
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 415,
-                          "end": 418,
-                          "text": "odd"
-                        }
-                      ],
-                      "span": {
-                        "start": 415,
-                        "end": 418,
-                        "lexeme": "odd"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -1175,6 +897,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 430,
               "end": 445,
+              "property": "background",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -1185,27 +908,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 442,
-                    "end": 445
+                    "end": 445,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "background",
-              "hasDartStyle": false,
-              "span": {
-                "start": 430,
-                "end": 445,
-                "lexeme": "background: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 420,
-            "end": 452,
-            "lexeme": "{\n        background: red;\n    }"
-          }
+          ]
         }
       },
       {
@@ -1235,13 +948,11 @@
                     "@class": "ElementSelector",
                     "@toString": "h1",
                     "start": 457,
-                    "end": 459
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 459,
+                    "name": "h1",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -1254,6 +965,7 @@
                     "@toString": ":nth-child",
                     "start": 459,
                     "end": 470,
+                    "name": "nth-child",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -1265,45 +977,20 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 479,
                           "end": 480,
-                          "text": "n"
+                          "text": "n",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "n",
+                            "start": 479,
+                            "end": 480,
+                            "name": "n"
+                          }
                         }
-                      ],
-                      "span": {
-                        "start": 479,
-                        "end": 480,
-                        "lexeme": "n"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 479,
-                      "end": 480,
-                      "expressions": [
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 479,
-                          "end": 480,
-                          "text": "n"
-                        }
-                      ],
-                      "span": {
-                        "start": 479,
-                        "end": 480,
-                        "lexeme": "n"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -1318,6 +1005,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 497,
               "end": 512,
+              "property": "background",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -1328,27 +1016,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 509,
-                    "end": 512
+                    "end": 512,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "background",
-              "hasDartStyle": false,
-              "span": {
-                "start": 497,
-                "end": 512,
-                "lexeme": "background: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 487,
-            "end": 519,
-            "lexeme": "{\n        background: red;\n    }"
-          }
+          ]
         }
       },
       {
@@ -1378,13 +1056,11 @@
                     "@class": "ElementSelector",
                     "@toString": "h1",
                     "start": 524,
-                    "end": 526
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 526,
+                    "name": "h1",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -1397,6 +1073,7 @@
                     "@toString": ":global",
                     "start": 526,
                     "end": 534,
+                    "name": "global",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -1408,45 +1085,20 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 534,
                           "end": 537,
-                          "text": "nav"
+                          "text": "nav",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "nav",
+                            "start": 534,
+                            "end": 537,
+                            "name": "nav"
+                          }
                         }
-                      ],
-                      "span": {
-                        "start": 534,
-                        "end": 537,
-                        "lexeme": "nav"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 534,
-                      "end": 537,
-                      "expressions": [
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 534,
-                          "end": 537,
-                          "text": "nav"
-                        }
-                      ],
-                      "span": {
-                        "start": 534,
-                        "end": 537,
-                        "lexeme": "nav"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -1461,6 +1113,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 549,
               "end": 564,
+              "property": "background",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -1471,27 +1124,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 561,
-                    "end": 564
+                    "end": 564,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "background",
-              "hasDartStyle": false,
-              "span": {
-                "start": 549,
-                "end": 564,
-                "lexeme": "background: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 539,
-            "end": 571,
-            "lexeme": "{\n        background: red;\n    }"
-          }
+          ]
         }
       },
       {
@@ -1521,13 +1164,11 @@
                     "@class": "ElementSelector",
                     "@toString": "h1",
                     "start": 576,
-                    "end": 578
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 578,
+                    "name": "h1",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -1540,6 +1181,7 @@
                     "@toString": ":nth-of-type",
                     "start": 578,
                     "end": 591,
+                    "name": "nth-of-type",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -1550,70 +1192,37 @@
                           "@class": "NumberTerm",
                           "@toString": "Instance of 'NumberTerm'",
                           "start": 591,
-                          "end": 593
+                          "end": 593,
+                          "text": "10",
+                          "value": 10
                         },
                         {
                           "@class": "LiteralTerm",
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 591,
                           "end": 594,
-                          "text": "n"
+                          "text": "n",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "n",
+                            "start": 593,
+                            "end": 594,
+                            "name": "n"
+                          }
                         },
                         {
                           "@class": "NumberTerm",
                           "@toString": "Instance of 'NumberTerm'",
                           "start": 591,
-                          "end": 596
+                          "end": 596,
+                          "text": "+1",
+                          "value": 1
                         }
-                      ],
-                      "span": {
-                        "start": 591,
-                        "end": 596,
-                        "lexeme": "10n+1"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 591,
-                      "end": 596,
-                      "expressions": [
-                        {
-                          "@class": "NumberTerm",
-                          "@toString": "Instance of 'NumberTerm'",
-                          "start": 591,
-                          "end": 593
-                        },
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 591,
-                          "end": 594,
-                          "text": "n"
-                        },
-                        {
-                          "@class": "NumberTerm",
-                          "@toString": "Instance of 'NumberTerm'",
-                          "start": 591,
-                          "end": 596
-                        }
-                      ],
-                      "span": {
-                        "start": 591,
-                        "end": 596,
-                        "lexeme": "10n+1"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -1628,6 +1237,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 607,
               "end": 622,
+              "property": "background",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -1638,27 +1248,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 619,
-                    "end": 622
+                    "end": 622,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "background",
-              "hasDartStyle": false,
-              "span": {
-                "start": 607,
-                "end": 622,
-                "lexeme": "background: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 597,
-            "end": 629,
-            "lexeme": "{\n        background: red;\n    }"
-          }
+          ]
         }
       },
       {
@@ -1688,13 +1288,11 @@
                     "@class": "ElementSelector",
                     "@toString": "h1",
                     "start": 634,
-                    "end": 636
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 636,
+                    "name": "h1",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -1707,6 +1305,7 @@
                     "@toString": ":nth-of-type",
                     "start": 636,
                     "end": 649,
+                    "name": "nth-of-type",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -1723,76 +1322,37 @@
                           "@class": "NumberTerm",
                           "@toString": "Instance of 'NumberTerm'",
                           "start": 649,
-                          "end": 651
+                          "end": 651,
+                          "text": "2",
+                          "value": 2
                         },
                         {
                           "@class": "LiteralTerm",
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 649,
                           "end": 652,
-                          "text": "n"
+                          "text": "n",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "n",
+                            "start": 651,
+                            "end": 652,
+                            "name": "n"
+                          }
                         },
                         {
                           "@class": "NumberTerm",
                           "@toString": "Instance of 'NumberTerm'",
                           "start": 649,
-                          "end": 654
+                          "end": 654,
+                          "text": "+3",
+                          "value": 3
                         }
-                      ],
-                      "span": {
-                        "start": 649,
-                        "end": 654,
-                        "lexeme": "-2n+3"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 649,
-                      "end": 654,
-                      "expressions": [
-                        {
-                          "@class": "OperatorMinus",
-                          "@toString": "Instance of 'OperatorMinus'",
-                          "start": 649,
-                          "end": 650
-                        },
-                        {
-                          "@class": "NumberTerm",
-                          "@toString": "Instance of 'NumberTerm'",
-                          "start": 649,
-                          "end": 651
-                        },
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 649,
-                          "end": 652,
-                          "text": "n"
-                        },
-                        {
-                          "@class": "NumberTerm",
-                          "@toString": "Instance of 'NumberTerm'",
-                          "start": 649,
-                          "end": 654
-                        }
-                      ],
-                      "span": {
-                        "start": 649,
-                        "end": 654,
-                        "lexeme": "-2n+3"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -1807,6 +1367,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 665,
               "end": 680,
+              "property": "background",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -1817,27 +1378,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 677,
-                    "end": 680
+                    "end": 680,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "background",
-              "hasDartStyle": false,
-              "span": {
-                "start": 665,
-                "end": 680,
-                "lexeme": "background: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 655,
-            "end": 687,
-            "lexeme": "{\n        background: red;\n    }"
-          }
+          ]
         }
       },
       {
@@ -1867,13 +1418,11 @@
                     "@class": "ElementSelector",
                     "@toString": "h1",
                     "start": 692,
-                    "end": 694
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 694,
+                    "name": "h1",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -1886,6 +1435,7 @@
                     "@toString": ":nth-of-type",
                     "start": 694,
                     "end": 707,
+                    "name": "nth-of-type",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -1896,44 +1446,15 @@
                           "@class": "NumberTerm",
                           "@toString": "Instance of 'NumberTerm'",
                           "start": 707,
-                          "end": 710
+                          "end": 710,
+                          "text": "+12",
+                          "value": 12
                         }
-                      ],
-                      "span": {
-                        "start": 707,
-                        "end": 710,
-                        "lexeme": "+12"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 707,
-                      "end": 710,
-                      "expressions": [
-                        {
-                          "@class": "NumberTerm",
-                          "@toString": "Instance of 'NumberTerm'",
-                          "start": 707,
-                          "end": 710
-                        }
-                      ],
-                      "span": {
-                        "start": 707,
-                        "end": 710,
-                        "lexeme": "+12"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -1948,6 +1469,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 721,
               "end": 736,
+              "property": "background",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -1958,27 +1480,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 733,
-                    "end": 736
+                    "end": 736,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "background",
-              "hasDartStyle": false,
-              "span": {
-                "start": 721,
-                "end": 736,
-                "lexeme": "background: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 711,
-            "end": 743,
-            "lexeme": "{\n        background: red;\n    }"
-          }
+          ]
         }
       },
       {
@@ -2008,13 +1520,11 @@
                     "@class": "ElementSelector",
                     "@toString": "h1",
                     "start": 748,
-                    "end": 750
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 750,
+                    "name": "h1",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -2027,6 +1537,7 @@
                     "@toString": ":nth-of-type",
                     "start": 750,
                     "end": 763,
+                    "name": "nth-of-type",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -2037,58 +1548,29 @@
                           "@class": "NumberTerm",
                           "@toString": "Instance of 'NumberTerm'",
                           "start": 763,
-                          "end": 765
+                          "end": 765,
+                          "text": "+3",
+                          "value": 3
                         },
                         {
                           "@class": "LiteralTerm",
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 763,
                           "end": 766,
-                          "text": "n"
+                          "text": "n",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "n",
+                            "start": 765,
+                            "end": 766,
+                            "name": "n"
+                          }
                         }
-                      ],
-                      "span": {
-                        "start": 763,
-                        "end": 766,
-                        "lexeme": "+3n"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 763,
-                      "end": 766,
-                      "expressions": [
-                        {
-                          "@class": "NumberTerm",
-                          "@toString": "Instance of 'NumberTerm'",
-                          "start": 763,
-                          "end": 765
-                        },
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 763,
-                          "end": 766,
-                          "text": "n"
-                        }
-                      ],
-                      "span": {
-                        "start": 763,
-                        "end": 766,
-                        "lexeme": "+3n"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -2103,6 +1585,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 777,
               "end": 792,
+              "property": "background",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -2113,27 +1596,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 789,
-                    "end": 792
+                    "end": 792,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "background",
-              "hasDartStyle": false,
-              "span": {
-                "start": 777,
-                "end": 792,
-                "lexeme": "background: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 767,
-            "end": 799,
-            "lexeme": "{\n        background: red;\n    }"
-          }
+          ]
         }
       }
     ]

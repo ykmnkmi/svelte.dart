@@ -23,19 +23,9 @@
               "@toString": "{opacity : 0}",
               "start": 16,
               "end": 28,
+              "constKeyword": null,
+              "typeArguments": null,
               "leftBracket": {
-                "start": 16,
-                "end": 17,
-                "type": "OPEN_CURLY_BRACKET",
-                "lexeme": "{"
-              },
-              "rightBracket": {
-                "start": 27,
-                "end": 28,
-                "type": "CLOSE_CURLY_BRACKET",
-                "lexeme": "}"
-              },
-              "beginToken": {
                 "start": 16,
                 "end": 17,
                 "type": "OPEN_CURLY_BRACKET",
@@ -48,25 +38,6 @@
                   "start": 17,
                   "end": 27,
                   "keyQuestion": null,
-                  "separator": {
-                    "start": 24,
-                    "end": 25,
-                    "type": "COLON",
-                    "lexeme": ":"
-                  },
-                  "valueQuestion": null,
-                  "beginToken": {
-                    "start": 17,
-                    "end": 24,
-                    "type": "IDENTIFIER",
-                    "lexeme": "opacity"
-                  },
-                  "endToken": {
-                    "start": 26,
-                    "end": 27,
-                    "type": "INT",
-                    "lexeme": "0"
-                  },
                   "key": {
                     "@class": "SimpleIdentifier",
                     "@toString": "opacity",
@@ -78,23 +49,15 @@
                       "type": "IDENTIFIER",
                       "lexeme": "opacity"
                     },
-                    "ancestorCascade": null,
-                    "beginToken": {
-                      "start": 17,
-                      "end": 24,
-                      "type": "IDENTIFIER",
-                      "lexeme": "opacity"
-                    },
-                    "endToken": {
-                      "start": 17,
-                      "end": 24,
-                      "type": "IDENTIFIER",
-                      "lexeme": "opacity"
-                    },
-                    "isQualified": false,
-                    "isSynthetic": false,
                     "name": "opacity"
                   },
+                  "separator": {
+                    "start": 24,
+                    "end": 25,
+                    "type": "COLON",
+                    "lexeme": ":"
+                  },
+                  "valueQuestion": null,
                   "value": {
                     "@class": "IntegerLiteral",
                     "@toString": "0",
@@ -106,34 +69,16 @@
                       "type": "INT",
                       "lexeme": "0"
                     },
-                    "value": 0,
-                    "beginToken": {
-                      "start": 26,
-                      "end": 27,
-                      "type": "INT",
-                      "lexeme": "0"
-                    },
-                    "endToken": {
-                      "start": 26,
-                      "end": 27,
-                      "type": "INT",
-                      "lexeme": "0"
-                    },
-                    "immediatelyNegated": false
+                    "value": 0
                   }
                 }
               ],
-              "endToken": {
+              "rightBracket": {
                 "start": 27,
                 "end": 28,
                 "type": "CLOSE_CURLY_BRACKET",
                 "lexeme": "}"
-              },
-              "isMap": false,
-              "isSet": false,
-              "constKeyword": null,
-              "isConst": false,
-              "typeArguments": null
+              }
             },
             "modifiers": [],
             "intro": true,

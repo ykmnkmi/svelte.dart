@@ -24,25 +24,7 @@
             "type": "STRING",
             "lexeme": "div"
           },
-          "value": "div",
-          "beginToken": {
-            "start": 22,
-            "end": 25,
-            "type": "STRING",
-            "lexeme": "div"
-          },
-          "contentsEnd": 25,
-          "contentsOffset": 22,
-          "endToken": {
-            "start": 22,
-            "end": 25,
-            "type": "STRING",
-            "lexeme": "div"
-          },
-          "isMultiline": false,
-          "isRaw": false,
-          "isSingleQuoted": false,
-          "isSynthetic": false
+          "value": "div"
         },
         "fragment": {
           "start": -1,
@@ -75,25 +57,7 @@
             "type": "STRING",
             "lexeme": "div"
           },
-          "value": "div",
-          "beginToken": {
-            "start": 67,
-            "end": 70,
-            "type": "STRING",
-            "lexeme": "div"
-          },
-          "contentsEnd": 70,
-          "contentsOffset": 67,
-          "endToken": {
-            "start": 67,
-            "end": 70,
-            "type": "STRING",
-            "lexeme": "div"
-          },
-          "isMultiline": false,
-          "isRaw": false,
-          "isSingleQuoted": false,
-          "isSynthetic": false
+          "value": "div"
         },
         "fragment": {
           "start": -1,
@@ -126,25 +90,7 @@
             "type": "STRING",
             "lexeme": "\"div\""
           },
-          "value": "div",
-          "beginToken": {
-            "start": 112,
-            "end": 117,
-            "type": "STRING",
-            "lexeme": "\"div\""
-          },
-          "contentsEnd": 116,
-          "contentsOffset": 113,
-          "endToken": {
-            "start": 112,
-            "end": 117,
-            "type": "STRING",
-            "lexeme": "\"div\""
-          },
-          "isMultiline": false,
-          "isRaw": false,
-          "isSingleQuoted": false,
-          "isSynthetic": false
+          "value": "div"
         },
         "fragment": {
           "start": -1,
@@ -177,25 +123,7 @@
             "type": "STRING",
             "lexeme": "'div'"
           },
-          "value": "div",
-          "beginToken": {
-            "start": 159,
-            "end": 164,
-            "type": "STRING",
-            "lexeme": "'div'"
-          },
-          "contentsEnd": 163,
-          "contentsOffset": 160,
-          "endToken": {
-            "start": 159,
-            "end": 164,
-            "type": "STRING",
-            "lexeme": "'div'"
-          },
-          "isMultiline": false,
-          "isRaw": false,
-          "isSingleQuoted": true,
-          "isSynthetic": false
+          "value": "div"
         },
         "fragment": {
           "start": -1,
@@ -245,25 +173,7 @@
             "type": "STRING",
             "lexeme": "\"div\""
           },
-          "value": "div",
-          "beginToken": {
-            "start": 206,
-            "end": 211,
-            "type": "STRING",
-            "lexeme": "\"div\""
-          },
-          "contentsEnd": 210,
-          "contentsOffset": 207,
-          "endToken": {
-            "start": 206,
-            "end": 211,
-            "type": "STRING",
-            "lexeme": "\"div\""
-          },
-          "isMultiline": false,
-          "isRaw": false,
-          "isSingleQuoted": false,
-          "isSynthetic": false
+          "value": "div"
         },
         "fragment": {
           "start": -1,

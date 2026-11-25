@@ -22,21 +22,6 @@
             "type": "IDENTIFIER",
             "lexeme": "thePromise"
           },
-          "ancestorCascade": null,
-          "beginToken": {
-            "start": 8,
-            "end": 18,
-            "type": "IDENTIFIER",
-            "lexeme": "thePromise"
-          },
-          "endToken": {
-            "start": 8,
-            "end": 18,
-            "type": "IDENTIFIER",
-            "lexeme": "thePromise"
-          },
-          "isQualified": "@error { Null check operator used on a null value }",
-          "isSynthetic": false,
           "name": "thePromise"
         },
         "value": null,
@@ -45,18 +30,6 @@
           "@toString": "theError",
           "start": 48,
           "end": 56,
-          "beginToken": {
-            "start": 48,
-            "end": 56,
-            "type": "IDENTIFIER",
-            "lexeme": "theError"
-          },
-          "endToken": {
-            "start": 48,
-            "end": 56,
-            "type": "IDENTIFIER",
-            "lexeme": "theError"
-          },
           "name": {
             "start": 48,
             "end": 56,
@@ -146,23 +119,24 @@
                       "@toString": "theError.message",
                       "start": 71,
                       "end": 87,
+                      "prefix": {
+                        "@class": "SimpleIdentifier",
+                        "@toString": "theError",
+                        "start": 71,
+                        "end": 79,
+                        "token": {
+                          "start": 71,
+                          "end": 79,
+                          "type": "IDENTIFIER",
+                          "lexeme": "theError"
+                        },
+                        "name": "theError"
+                      },
                       "period": {
                         "start": 79,
                         "end": 80,
                         "type": "PERIOD",
                         "lexeme": "."
-                      },
-                      "beginToken": {
-                        "start": 71,
-                        "end": 79,
-                        "type": "IDENTIFIER",
-                        "lexeme": "theError"
-                      },
-                      "endToken": {
-                        "start": 80,
-                        "end": 87,
-                        "type": "IDENTIFIER",
-                        "lexeme": "message"
                       },
                       "identifier": {
                         "@class": "SimpleIdentifier",
@@ -175,52 +149,7 @@
                           "type": "IDENTIFIER",
                           "lexeme": "message"
                         },
-                        "ancestorCascade": null,
-                        "beginToken": {
-                          "start": 80,
-                          "end": 87,
-                          "type": "IDENTIFIER",
-                          "lexeme": "message"
-                        },
-                        "endToken": {
-                          "start": 80,
-                          "end": 87,
-                          "type": "IDENTIFIER",
-                          "lexeme": "message"
-                        },
-                        "isQualified": true,
-                        "isSynthetic": false,
                         "name": "message"
-                      },
-                      "isDeferred": false,
-                      "name": "theError.message",
-                      "prefix": {
-                        "@class": "SimpleIdentifier",
-                        "@toString": "theError",
-                        "start": 71,
-                        "end": 79,
-                        "token": {
-                          "start": 71,
-                          "end": 79,
-                          "type": "IDENTIFIER",
-                          "lexeme": "theError"
-                        },
-                        "ancestorCascade": null,
-                        "beginToken": {
-                          "start": 71,
-                          "end": 79,
-                          "type": "IDENTIFIER",
-                          "lexeme": "theError"
-                        },
-                        "endToken": {
-                          "start": 71,
-                          "end": 79,
-                          "type": "IDENTIFIER",
-                          "lexeme": "theError"
-                        },
-                        "isQualified": false,
-                        "isSynthetic": false,
-                        "name": "theError"
                       }
                     }
                   }

@@ -17,24 +17,6 @@
           "@toString": "x > 10",
           "start": 5,
           "end": 11,
-          "operator": {
-            "start": 7,
-            "end": 8,
-            "type": "GT",
-            "lexeme": ">"
-          },
-          "beginToken": {
-            "start": 5,
-            "end": 6,
-            "type": "IDENTIFIER",
-            "lexeme": "x"
-          },
-          "endToken": {
-            "start": 9,
-            "end": 11,
-            "type": "INT",
-            "lexeme": "10"
-          },
           "leftOperand": {
             "@class": "SimpleIdentifier",
             "@toString": "x",
@@ -46,22 +28,13 @@
               "type": "IDENTIFIER",
               "lexeme": "x"
             },
-            "ancestorCascade": null,
-            "beginToken": {
-              "start": 5,
-              "end": 6,
-              "type": "IDENTIFIER",
-              "lexeme": "x"
-            },
-            "endToken": {
-              "start": 5,
-              "end": 6,
-              "type": "IDENTIFIER",
-              "lexeme": "x"
-            },
-            "isQualified": false,
-            "isSynthetic": false,
             "name": "x"
+          },
+          "operator": {
+            "start": 7,
+            "end": 8,
+            "type": "GT",
+            "lexeme": ">"
           },
           "rightOperand": {
             "@class": "IntegerLiteral",
@@ -74,25 +47,8 @@
               "type": "INT",
               "lexeme": "10"
             },
-            "value": 10,
-            "beginToken": {
-              "start": 9,
-              "end": 11,
-              "type": "INT",
-              "lexeme": "10"
-            },
-            "endToken": {
-              "start": 9,
-              "end": 11,
-              "type": "INT",
-              "lexeme": "10"
-            },
-            "immediatelyNegated": false
-          },
-          "canBeConst": false,
-          "inConstantContext": false,
-          "isAssignable": false,
-          "unParenthesized": "@seen { self }"
+            "value": 10
+          }
         },
         "consequent": {
           "start": -1,

@@ -18,24 +18,6 @@
           "@toString": "foo ? Foo : Bar",
           "start": 25,
           "end": 40,
-          "question": {
-            "start": 29,
-            "end": 30,
-            "type": "QUESTION",
-            "lexeme": "?"
-          },
-          "colon": {
-            "start": 35,
-            "end": 36,
-            "type": "COLON",
-            "lexeme": ":"
-          },
-          "beginToken": {
-            "start": 25,
-            "end": 28,
-            "type": "IDENTIFIER",
-            "lexeme": "foo"
-          },
           "condition": {
             "@class": "SimpleIdentifier",
             "@toString": "foo",
@@ -47,56 +29,13 @@
               "type": "IDENTIFIER",
               "lexeme": "foo"
             },
-            "ancestorCascade": null,
-            "beginToken": {
-              "start": 25,
-              "end": 28,
-              "type": "IDENTIFIER",
-              "lexeme": "foo"
-            },
-            "endToken": {
-              "start": 25,
-              "end": 28,
-              "type": "IDENTIFIER",
-              "lexeme": "foo"
-            },
-            "isQualified": false,
-            "isSynthetic": false,
             "name": "foo"
           },
-          "elseExpression": {
-            "@class": "SimpleIdentifier",
-            "@toString": "Bar",
-            "start": 37,
-            "end": 40,
-            "token": {
-              "start": 37,
-              "end": 40,
-              "type": "IDENTIFIER",
-              "lexeme": "Bar"
-            },
-            "ancestorCascade": null,
-            "beginToken": {
-              "start": 37,
-              "end": 40,
-              "type": "IDENTIFIER",
-              "lexeme": "Bar"
-            },
-            "endToken": {
-              "start": 37,
-              "end": 40,
-              "type": "IDENTIFIER",
-              "lexeme": "Bar"
-            },
-            "isQualified": false,
-            "isSynthetic": false,
-            "name": "Bar"
-          },
-          "endToken": {
-            "start": 37,
-            "end": 40,
-            "type": "IDENTIFIER",
-            "lexeme": "Bar"
+          "question": {
+            "start": 29,
+            "end": 30,
+            "type": "QUESTION",
+            "lexeme": "?"
           },
           "thenExpression": {
             "@class": "SimpleIdentifier",
@@ -109,27 +48,27 @@
               "type": "IDENTIFIER",
               "lexeme": "Foo"
             },
-            "ancestorCascade": null,
-            "beginToken": {
-              "start": 31,
-              "end": 34,
-              "type": "IDENTIFIER",
-              "lexeme": "Foo"
-            },
-            "endToken": {
-              "start": 31,
-              "end": 34,
-              "type": "IDENTIFIER",
-              "lexeme": "Foo"
-            },
-            "isQualified": false,
-            "isSynthetic": false,
             "name": "Foo"
           },
-          "canBeConst": false,
-          "inConstantContext": false,
-          "isAssignable": false,
-          "unParenthesized": "@seen { self }"
+          "colon": {
+            "start": 35,
+            "end": 36,
+            "type": "COLON",
+            "lexeme": ":"
+          },
+          "elseExpression": {
+            "@class": "SimpleIdentifier",
+            "@toString": "Bar",
+            "start": 37,
+            "end": 40,
+            "token": {
+              "start": 37,
+              "end": 40,
+              "type": "IDENTIFIER",
+              "lexeme": "Bar"
+            },
+            "name": "Bar"
+          }
         },
         "fragment": {
           "start": -1,

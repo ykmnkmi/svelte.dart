@@ -1,3 +1,2 @@
-.dart_tool/
-_*.json
-pubspec.lock
+/test/check.dart
+/test/check.json

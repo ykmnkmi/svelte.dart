@@ -4,7 +4,6 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:collection/collection.dart';
-import 'package:svelte_ast/mirror_mapper.dart';
 import 'package:svelte_ast/svelte_ast.dart';
 
 const DeepCollectionEquality equality = DeepCollectionEquality.unordered();
@@ -46,7 +45,7 @@ void generate(FileSystemEntity sample) {
     file = File.fromUri(sample.uri.resolve('input.svelte'));
     content = file.readAsStringSync();
     root = parse(content, uri: file.uri);
-    actual = root.toJson(mapper);
+    actual = root.toJson(jsonMapper);
 
     file = File.fromUri(sample.uri.resolve('output.json'));
 

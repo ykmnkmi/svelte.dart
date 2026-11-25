@@ -40,21 +40,6 @@
                   "type": "IDENTIFIER",
                   "lexeme": "foo"
                 },
-                "ancestorCascade": null,
-                "beginToken": {
-                  "start": 52,
-                  "end": 55,
-                  "type": "IDENTIFIER",
-                  "lexeme": "foo"
-                },
-                "endToken": {
-                  "start": 52,
-                  "end": 55,
-                  "type": "IDENTIFIER",
-                  "lexeme": "foo"
-                },
-                "isQualified": "@error { Null check operator used on a null value }",
-                "isSynthetic": false,
                 "name": "foo"
               }
             },

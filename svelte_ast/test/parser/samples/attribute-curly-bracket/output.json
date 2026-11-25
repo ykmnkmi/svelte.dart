@@ -41,20 +41,7 @@
                     "type": "INT",
                     "lexeme": "1"
                   },
-                  "value": 1,
-                  "beginToken": {
-                    "start": 13,
-                    "end": 14,
-                    "type": "INT",
-                    "lexeme": "1"
-                  },
-                  "endToken": {
-                    "start": 13,
-                    "end": 14,
-                    "type": "INT",
-                    "lexeme": "1"
-                  },
-                  "immediatelyNegated": "@error { Null check operator used on a null value }"
+                  "value": 1
                 }
               }
             ],

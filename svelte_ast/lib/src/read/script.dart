@@ -145,7 +145,9 @@ extension ScriptParser on Parser {
           } else if (next.type == dart.Keyword.EXTERNAL) {
             next = next.next!;
             next = fastaParser.parseTopLevelMember(next);
-            nodes.add(astBuilder.declarations.removeLast());
+            dart.TopLevelDeclarationImpl last = astBuilder.declarations
+                .removeLast();
+            nodes.add(dart.V1Projection.toV1CompilationUnitMember(last));
 
             Object? object = astBuilder.pop();
             assert(object == null);
@@ -155,11 +157,11 @@ extension ScriptParser on Parser {
 
             Object? statement = astBuilder.pop();
 
-            if (statement is! dart.Statement) {
+            if (statement is! dart.StatementImpl) {
               dartError('Expected a statement.', previous.end);
             }
 
-            nodes.add(statement);
+            nodes.add(dart.V1Projection.toV1Statement(statement));
             next = next.next!;
           }
         }

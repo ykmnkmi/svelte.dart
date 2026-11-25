@@ -49,21 +49,6 @@
                         "type": "IDENTIFIER",
                         "lexeme": "animal"
                       },
-                      "ancestorCascade": null,
-                      "beginToken": {
-                        "start": 32,
-                        "end": 38,
-                        "type": "IDENTIFIER",
-                        "lexeme": "animal"
-                      },
-                      "endToken": {
-                        "start": 32,
-                        "end": 38,
-                        "type": "IDENTIFIER",
-                        "lexeme": "animal"
-                      },
-                      "isQualified": "@error { Null check operator used on a null value }",
-                      "isSynthetic": false,
                       "name": "animal"
                     }
                   }
@@ -132,21 +117,6 @@
             "type": "IDENTIFIER",
             "lexeme": "animals"
           },
-          "ancestorCascade": null,
-          "beginToken": {
-            "start": 7,
-            "end": 14,
-            "type": "IDENTIFIER",
-            "lexeme": "animals"
-          },
-          "endToken": {
-            "start": 7,
-            "end": 14,
-            "type": "IDENTIFIER",
-            "lexeme": "animals"
-          },
-          "isQualified": "@error { Null check operator used on a null value }",
-          "isSynthetic": false,
           "name": "animals"
         },
         "context": {
@@ -154,18 +124,6 @@
           "@toString": "animal",
           "start": 18,
           "end": 24,
-          "beginToken": {
-            "start": 18,
-            "end": 24,
-            "type": "IDENTIFIER",
-            "lexeme": "animal"
-          },
-          "endToken": {
-            "start": 18,
-            "end": 24,
-            "type": "IDENTIFIER",
-            "lexeme": "animal"
-          },
           "name": {
             "start": 18,
             "end": 24,

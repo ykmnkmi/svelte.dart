@@ -1,3 +1,8 @@
+## 1.0.0-33.beta
+
+- Bump SDK to `>=3.14.0 <4.0.0`.
+- Bump `analyzer` to `^14.7.0`.
+
 ## 1.0.0-32.beta
 
 - Bump SDK to `>=3.13.0 <4.0.0`.

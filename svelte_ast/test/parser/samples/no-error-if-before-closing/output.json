@@ -23,20 +23,7 @@
             "type": "TRUE",
             "lexeme": "true"
           },
-          "value": true,
-          "beginToken": {
-            "start": 5,
-            "end": 9,
-            "type": "TRUE",
-            "lexeme": "true"
-          },
-          "endToken": {
-            "start": 5,
-            "end": 9,
-            "type": "TRUE",
-            "lexeme": "true"
-          },
-          "isSynthetic": false
+          "value": true
         },
         "consequent": {
           "start": -1,
@@ -97,20 +84,7 @@
             "type": "TRUE",
             "lexeme": "true"
           },
-          "value": true,
-          "beginToken": {
-            "start": 41,
-            "end": 45,
-            "type": "TRUE",
-            "lexeme": "true"
-          },
-          "endToken": {
-            "start": 41,
-            "end": 45,
-            "type": "TRUE",
-            "lexeme": "true"
-          },
-          "isSynthetic": false
+          "value": true
         },
         "consequent": {
           "start": -1,
@@ -170,38 +144,13 @@
             "type": "TRUE",
             "lexeme": "true"
           },
-          "value": true,
-          "beginToken": {
-            "start": 77,
-            "end": 81,
-            "type": "TRUE",
-            "lexeme": "true"
-          },
-          "endToken": {
-            "start": 77,
-            "end": 81,
-            "type": "TRUE",
-            "lexeme": "true"
-          },
-          "isSynthetic": false
+          "value": true
         },
         "value": {
           "@class": "AssignedVariablePattern",
           "@toString": "f",
           "start": 100,
           "end": 101,
-          "beginToken": {
-            "start": 100,
-            "end": 101,
-            "type": "IDENTIFIER",
-            "lexeme": "f"
-          },
-          "endToken": {
-            "start": 100,
-            "end": 101,
-            "type": "IDENTIFIER",
-            "lexeme": "f"
-          },
           "name": {
             "start": 100,
             "end": 101,
@@ -282,38 +231,13 @@
             "type": "TRUE",
             "lexeme": "true"
           },
-          "value": true,
-          "beginToken": {
-            "start": 121,
-            "end": 125,
-            "type": "TRUE",
-            "lexeme": "true"
-          },
-          "endToken": {
-            "start": 121,
-            "end": 125,
-            "type": "TRUE",
-            "lexeme": "true"
-          },
-          "isSynthetic": false
+          "value": true
         },
         "value": {
           "@class": "AssignedVariablePattern",
           "@toString": "f",
           "start": 141,
           "end": 142,
-          "beginToken": {
-            "start": 141,
-            "end": 142,
-            "type": "IDENTIFIER",
-            "lexeme": "f"
-          },
-          "endToken": {
-            "start": 141,
-            "end": 142,
-            "type": "IDENTIFIER",
-            "lexeme": "f"
-          },
           "name": {
             "start": 141,
             "end": 142,

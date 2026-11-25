@@ -29,21 +29,6 @@
                 "type": "IDENTIFIER",
                 "lexeme": "isFoo"
               },
-              "ancestorCascade": null,
-              "beginToken": {
-                "start": 16,
-                "end": 21,
-                "type": "IDENTIFIER",
-                "lexeme": "isFoo"
-              },
-              "endToken": {
-                "start": 16,
-                "end": 21,
-                "type": "IDENTIFIER",
-                "lexeme": "isFoo"
-              },
-              "isQualified": "@error { Null check operator used on a null value }",
-              "isSynthetic": false,
               "name": "isFoo"
             }
           }

@@ -36,21 +36,6 @@
                 "type": "IDENTIFIER",
                 "lexeme": "name"
               },
-              "ancestorCascade": null,
-              "beginToken": {
-                "start": 51,
-                "end": 55,
-                "type": "IDENTIFIER",
-                "lexeme": "name"
-              },
-              "endToken": {
-                "start": 51,
-                "end": 55,
-                "type": "IDENTIFIER",
-                "lexeme": "name"
-              },
-              "isQualified": "@error { Null check operator used on a null value }",
-              "isSynthetic": false,
               "name": "name"
             }
           }
@@ -81,29 +66,13 @@
         "@toString": "var name;",
         "start": 11,
         "end": 20,
-        "semicolon": {
-          "start": 19,
-          "end": 20,
-          "type": "SEMICOLON",
-          "lexeme": ";"
-        },
-        "beginToken": {
-          "start": 11,
-          "end": 14,
-          "type": "VAR",
-          "lexeme": "var"
-        },
-        "endToken": {
-          "start": 19,
-          "end": 20,
-          "type": "SEMICOLON",
-          "lexeme": ";"
-        },
         "variables": {
           "@class": "VariableDeclarationList",
           "@toString": "var name",
           "start": 11,
           "end": 19,
+          "documentationComment": null,
+          "metadata": [],
           "lateKeyword": null,
           "keyword": {
             "start": 11,
@@ -111,12 +80,15 @@
             "type": "VAR",
             "lexeme": "var"
           },
+          "type": null,
           "variables": [
             {
               "@class": "VariableDeclaration",
               "@toString": "name",
               "start": 15,
               "end": 19,
+              "documentationComment": null,
+              "metadata": [],
               "name": {
                 "start": 15,
                 "end": 19,
@@ -124,45 +96,15 @@
                 "lexeme": "name"
               },
               "equals": null,
-              "hasInitializer": false,
-              "documentationComment": null,
-              "endToken": {
-                "start": 15,
-                "end": 19,
-                "type": "IDENTIFIER",
-                "lexeme": "name"
-              },
-              "firstTokenAfterCommentAndMetadata": {
-                "start": 15,
-                "end": 19,
-                "type": "IDENTIFIER",
-                "lexeme": "name"
-              },
-              "initializer": null,
-              "isConst": false,
-              "isFinal": false,
-              "isLate": false
+              "initializer": null
             }
-          ],
-          "endToken": {
-            "start": 15,
-            "end": 19,
-            "type": "IDENTIFIER",
-            "lexeme": "name"
-          },
-          "firstTokenAfterCommentAndMetadata": {
-            "start": 11,
-            "end": 14,
-            "type": "VAR",
-            "lexeme": "var"
-          },
-          "isConst": false,
-          "isFinal": false,
-          "isLate": false,
-          "type": null,
-          "documentationComment": null,
-          "metadata": [],
-          "sortedCommentAndAnnotations": []
+          ]
+        },
+        "semicolon": {
+          "start": 19,
+          "end": 20,
+          "type": "SEMICOLON",
+          "lexeme": ";"
         }
       }
     ]

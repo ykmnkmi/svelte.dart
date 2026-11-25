@@ -50,6 +50,8 @@
                     "@toString": "::view-transition-old",
                     "start": 52,
                     "end": 74,
+                    "name": "view-transition-old",
+                    "isLegacy": false,
                     "expression": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -61,7 +63,14 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 74,
                           "end": 75,
-                          "text": "x"
+                          "text": "x",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "x",
+                            "start": 74,
+                            "end": 75,
+                            "name": "x"
+                          }
                         },
                         {
                           "@class": "OperatorMinus",
@@ -74,24 +83,20 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 75,
                           "end": 77,
-                          "text": "y"
+                          "text": "y",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "y",
+                            "start": 76,
+                            "end": 77,
+                            "name": "y"
+                          }
                         }
-                      ],
-                      "span": {
-                        "start": 75,
-                        "end": 77,
-                        "lexeme": "-y"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 1
+              ]
             }
           ]
         },
@@ -106,6 +111,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 86,
               "end": 96,
+              "property": "color",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -116,27 +122,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 93,
-                    "end": 96
+                    "end": 96,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "color",
-              "hasDartStyle": false,
-              "span": {
-                "start": 86,
-                "end": 96,
-                "lexeme": "color: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 80,
-            "end": 101,
-            "lexeme": "{\n    color: red;\n  }"
-          }
+          ]
         }
       },
       {
@@ -167,37 +163,15 @@
                     "@toString": ":global",
                     "start": 104,
                     "end": 112,
+                    "name": "global",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
                       "start": 112,
                       "end": 113,
-                      "expressions": [],
-                      "span": {
-                        "start": 112,
-                        "end": 113,
-                        "lexeme": ":"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 112,
-                      "end": 113,
-                      "expressions": [],
-                      "span": {
-                        "start": 112,
-                        "end": 113,
-                        "lexeme": ":"
-                      }
+                      "expressions": []
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -210,6 +184,7 @@
                     "@toString": ":view-transition-old",
                     "start": 113,
                     "end": 134,
+                    "name": "view-transition-old",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -221,7 +196,14 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 134,
                           "end": 135,
-                          "text": "x"
+                          "text": "x",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "x",
+                            "start": 134,
+                            "end": 135,
+                            "name": "x"
+                          }
                         },
                         {
                           "@class": "OperatorMinus",
@@ -234,58 +216,20 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 135,
                           "end": 137,
-                          "text": "y"
+                          "text": "y",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "y",
+                            "start": 136,
+                            "end": 137,
+                            "name": "y"
+                          }
                         }
-                      ],
-                      "span": {
-                        "start": 135,
-                        "end": 137,
-                        "lexeme": "-y"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 135,
-                      "end": 137,
-                      "expressions": [
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 134,
-                          "end": 135,
-                          "text": "x"
-                        },
-                        {
-                          "@class": "OperatorMinus",
-                          "@toString": "Instance of 'OperatorMinus'",
-                          "start": 135,
-                          "end": 136
-                        },
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 135,
-                          "end": 137,
-                          "text": "y"
-                        }
-                      ],
-                      "span": {
-                        "start": 135,
-                        "end": 137,
-                        "lexeme": "-y"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -294,12 +238,7 @@
           "@toString": "Instance of 'DeclarationGroup'",
           "start": 138,
           "end": 142,
-          "declarations": [],
-          "span": {
-            "start": 138,
-            "end": 142,
-            "lexeme": ")  {"
-          }
+          "declarations": []
         }
       },
       {
@@ -329,13 +268,11 @@
                     "@class": "ElementSelector",
                     "@toString": "color",
                     "start": 147,
-                    "end": 152
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 152,
+                    "name": "color",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -347,16 +284,11 @@
                     "@class": "PseudoClassSelector",
                     "@toString": ":red",
                     "start": 152,
-                    "end": 157
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 157,
+                    "name": "red"
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -365,12 +297,7 @@
           "@toString": "Instance of 'DeclarationGroup'",
           "start": 157,
           "end": 162,
-          "declarations": [],
-          "span": {
-            "start": 157,
-            "end": 162,
-            "lexeme": ";\n  }"
-          }
+          "declarations": []
         }
       },
       {
@@ -401,6 +328,8 @@
                     "@toString": "::highlight",
                     "start": 165,
                     "end": 177,
+                    "name": "highlight",
+                    "isLegacy": false,
                     "expression": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -412,7 +341,14 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 177,
                           "end": 184,
-                          "text": "rainbow"
+                          "text": "rainbow",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "rainbow",
+                            "start": 177,
+                            "end": 184,
+                            "name": "rainbow"
+                          }
                         },
                         {
                           "@class": "OperatorMinus",
@@ -425,7 +361,14 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 184,
                           "end": 190,
-                          "text": "color"
+                          "text": "color",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "color",
+                            "start": 185,
+                            "end": 190,
+                            "name": "color"
+                          }
                         },
                         {
                           "@class": "OperatorMinus",
@@ -437,24 +380,15 @@
                           "@class": "NumberTerm",
                           "@toString": "Instance of 'NumberTerm'",
                           "start": 190,
-                          "end": 192
+                          "end": 192,
+                          "text": "1",
+                          "value": 1
                         }
-                      ],
-                      "span": {
-                        "start": 190,
-                        "end": 192,
-                        "lexeme": "-1"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 1
+              ]
             }
           ]
         },
@@ -469,6 +403,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 200,
               "end": 210,
+              "property": "color",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -479,27 +414,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 207,
-                    "end": 210
+                    "end": 210,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "color",
-              "hasDartStyle": false,
-              "span": {
-                "start": 200,
-                "end": 210,
-                "lexeme": "color: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 194,
-            "end": 215,
-            "lexeme": "{\n    color: red;\n  }"
-          }
+          ]
         }
       },
       {
@@ -529,13 +454,11 @@
                     "@class": "ElementSelector",
                     "@toString": "custom-element",
                     "start": 218,
-                    "end": 232
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 232,
+                    "name": "custom-element",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -548,6 +471,8 @@
                     "@toString": "::part",
                     "start": 232,
                     "end": 239,
+                    "name": "part",
+                    "isLegacy": false,
                     "expression": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -559,24 +484,20 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 239,
                           "end": 242,
-                          "text": "foo"
+                          "text": "foo",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "foo",
+                            "start": 239,
+                            "end": 242,
+                            "name": "foo"
+                          }
                         }
-                      ],
-                      "span": {
-                        "start": 239,
-                        "end": 242,
-                        "lexeme": "foo"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -591,6 +512,7 @@
               "@toString": "Instance of 'Declaration'",
               "start": 250,
               "end": 260,
+              "property": "color",
               "expression": {
                 "@class": "Expressions",
                 "@toString": "Instance of 'Expressions'",
@@ -601,27 +523,17 @@
                     "@class": "HexColorTerm",
                     "@toString": "Instance of 'HexColorTerm'",
                     "start": 257,
-                    "end": 260
+                    "end": 260,
+                    "text": "f00",
+                    "value": 16711680
                   }
                 ]
               },
               "dartStyle": null,
               "important": false,
-              "isIE7": false,
-              "property": "color",
-              "hasDartStyle": false,
-              "span": {
-                "start": 250,
-                "end": 260,
-                "lexeme": "color: red"
-              }
+              "isIE7": false
             }
-          ],
-          "span": {
-            "start": 244,
-            "end": 265,
-            "lexeme": "{\n    color: red;\n  }"
-          }
+          ]
         }
       },
       {
@@ -652,24 +564,16 @@
                     "@toString": "::slotted",
                     "start": 268,
                     "end": 278,
+                    "name": "slotted",
+                    "isLegacy": false,
                     "expression": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
                       "start": 278,
                       "end": 279,
-                      "expressions": [],
-                      "span": {
-                        "start": 278,
-                        "end": 279,
-                        "lexeme": "."
-                      }
+                      "expressions": []
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -681,16 +585,13 @@
                     "@class": "ElementSelector",
                     "@toString": "content",
                     "start": 279,
-                    "end": 286
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 286,
+                    "name": "content",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -699,12 +600,7 @@
           "@toString": "Instance of 'DeclarationGroup'",
           "start": 286,
           "end": 289,
-          "declarations": [],
-          "span": {
-            "start": 286,
-            "end": 289,
-            "lexeme": ") {"
-          }
+          "declarations": []
         }
       },
       {
@@ -734,13 +630,11 @@
                     "@class": "ElementSelector",
                     "@toString": "color",
                     "start": 294,
-                    "end": 299
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 299,
+                    "name": "color",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -752,16 +646,11 @@
                     "@class": "PseudoClassSelector",
                     "@toString": ":red",
                     "start": 299,
-                    "end": 304
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 304,
+                    "name": "red"
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -770,12 +659,7 @@
           "@toString": "Instance of 'DeclarationGroup'",
           "start": 304,
           "end": 309,
-          "declarations": [],
-          "span": {
-            "start": 304,
-            "end": 309,
-            "lexeme": ";\n  }"
-          }
+          "declarations": []
         }
       },
       {
@@ -806,6 +690,7 @@
                     "@toString": ":is",
                     "start": 312,
                     "end": 316,
+                    "name": "is",
                     "argument": {
                       "@class": "SelectorExpression",
                       "@toString": "Instance of 'SelectorExpression'",
@@ -817,42 +702,18 @@
                           "@toString": "Instance of 'LiteralTerm'",
                           "start": 332,
                           "end": 338,
-                          "text": "button"
+                          "text": "button",
+                          "value": {
+                            "@class": "Identifier",
+                            "@toString": "button",
+                            "start": 332,
+                            "end": 338,
+                            "name": "button"
+                          }
                         }
-                      ],
-                      "span": {
-                        "start": 332,
-                        "end": 338,
-                        "lexeme": "button"
-                      }
-                    },
-                    "selector": "@error { type 'SelectorExpression' is not a subtype of type 'Selector' in type cast }",
-                    "expression": {
-                      "@class": "SelectorExpression",
-                      "@toString": "Instance of 'SelectorExpression'",
-                      "start": 332,
-                      "end": 338,
-                      "expressions": [
-                        {
-                          "@class": "LiteralTerm",
-                          "@toString": "Instance of 'LiteralTerm'",
-                          "start": 332,
-                          "end": 338,
-                          "text": "button"
-                        }
-                      ],
-                      "span": {
-                        "start": 332,
-                        "end": 338,
-                        "lexeme": "button"
-                      }
+                      ]
                     }
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -864,13 +725,11 @@
                     "@class": "ElementSelector",
                     "@toString": "h1",
                     "start": 359,
-                    "end": 361
-                  },
-                  "isCombinatorNone": false,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": true
+                    "end": 361,
+                    "name": "h1",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -882,16 +741,13 @@
                     "@class": "ElementSelector",
                     "@toString": "p",
                     "start": 364,
-                    "end": 365
-                  },
-                  "isCombinatorNone": false,
-                  "isCombinatorPlus": true,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 365,
+                    "name": "p",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 }
-              ],
-              "length": 3
+              ]
             }
           ]
         },
@@ -900,12 +756,7 @@
           "@toString": "Instance of 'DeclarationGroup'",
           "start": 370,
           "end": 372,
-          "declarations": [],
-          "span": {
-            "start": 370,
-            "end": 372,
-            "lexeme": "){"
-          }
+          "declarations": []
         }
       },
       {
@@ -935,13 +786,11 @@
                     "@class": "ElementSelector",
                     "@toString": "color",
                     "start": 377,
-                    "end": 382
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 382,
+                    "name": "color",
+                    "isWildcard": false,
+                    "isThis": false
+                  }
                 },
                 {
                   "@class": "SimpleSelectorSequence",
@@ -953,16 +802,11 @@
                     "@class": "PseudoClassSelector",
                     "@toString": ":red",
                     "start": 382,
-                    "end": 387
-                  },
-                  "isCombinatorNone": true,
-                  "isCombinatorPlus": false,
-                  "isCombinatorGreater": false,
-                  "isCombinatorTilde": false,
-                  "isCombinatorDescendant": false
+                    "end": 387,
+                    "name": "red"
+                  }
                 }
-              ],
-              "length": 2
+              ]
             }
           ]
         },
@@ -971,12 +815,7 @@
           "@toString": "Instance of 'DeclarationGroup'",
           "start": 387,
           "end": 392,
-          "declarations": [],
-          "span": {
-            "start": 387,
-            "end": 392,
-            "lexeme": ";\n  }"
-          }
+          "declarations": []
         }
       }
     ]
