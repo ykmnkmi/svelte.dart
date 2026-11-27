@@ -1,19 +1,18 @@
 <script type="text/x-dart">
   import 'package:svelte/svelte.dart';
 
-  @bindable
   var value = bindableProp<String>('');
   
   var onSubmit = prop<void Function()?>();
 
   void Function() select(String num) {
     return () {
-      value + = num;
+      value.set(value() + num);
     };
   }
 
   void clear() {
-    value = '';
+    value.set('');
   }
 </script>
 
@@ -29,7 +28,7 @@
   <button onclick={select('9')}>9</button>
 
   <button disabled={value().isEmpty} onclick={clear}>clear</button>
-  <button on:click={select('0')}>0</button>
+  <button onclick={select('0')}>0</button>
   <button disabled={value().isEmpty} onclick={onSubmit}>submit</button>
 </div>
 
