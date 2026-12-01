@@ -49,14 +49,64 @@ Dart port of the Svelte framework with no magic transofrmations.
 <p>{doubled()} * 2 = {quadrupled()}</p>
 ```
 
-Which should be compiled to this:
+should be compiled to functional component:
 
 ```dart
 import 'dart:async';
 
 import 'package:svelte/svelte.dart';
+import 'package:web/web.dart';
+
+@Svelte()
+Node app({Prop<int> step = const .value(1)}) {
+  var count = state<int>(0);
+  var doubled = derived<int>(() => count() * 2);
+  var quadrupled = derived<int>(() => doubled() * 2);
+
+  void handleClick(Event _) {
+    count.set(count() + step());
+  }
+
+  onMount(() {
+    final timer = Timer.periodic(const Duration(seconds: 1), (timer) {
+      count.increment();
+    });
+
+    return () {
+      timer.cancel();
+    };
+  });
+
+  return Fragment(
+    children: <Node>[
+      Button(
+        onClick: handleClick,
+        children: <Node>[
+          Text('Clicked ${count()} ${count() == 1 ? 'time' : 'times'}'),
+        ],
+      ),
+      Paragraph(
+        children: <Node>[
+          Text('${count()} * 2 = ${doubled()}'),
+        ],
+      ),
+      Paragraph(
+        children: <Node>[
+          Text('${doubled()} * 2 = ${quadrupled()}'),
+        ],
+      ),
+    ],
+  );
+}
+```
+
+which should be compiled to this:
+
+```dart
+import 'dart:async';
 
 import 'package:svelte/src/internal.dart' as $;
+import 'package:svelte/svelte.dart';
 import 'package:web/web.dart';
 
 base class App extends Component {
@@ -65,7 +115,7 @@ base class App extends Component {
     1,
   );
 
-  App({int step = 1}) : step = prop<int>(step);
+  App({this.step = const .value(1)});
 
   Prop<int> step;
 
@@ -75,7 +125,7 @@ base class App extends Component {
     var doubled = derived<int>(() => count() * 2);
     var quadrupled = derived<int>(() => doubled() * 2);
 
-    void handleClick() {
+    void handleClick(Event _) {
       count.set(count() + step());
     }
 
@@ -111,7 +161,7 @@ base class App extends Component {
       $.setText(text2, '${doubled()} * 2 = ${quadrupled()}');
     });
 
-    $.eventVoid('click', button, handleClick);
+    $.event('click', button, handleClick);
     $.append(anchor, fragment);
   }
 }
@@ -122,17 +172,18 @@ Status:
 - [ ] Runtime
   - [ ] internal 🔥
   - [ ] ...
-- [ ] Compiler/Transofrmer
+- [ ] DSL
 - [ ] Builder/Generator 🔥
-  - `.svelte` > `.svelte.dart`
-  - `.svelte.dart` > `.dart`
+  - [ ] `.svelte` > `.svelte.dart`
+  - [ ] `.svelte.dart` > `.dart`
 - [ ] Examples (to test runtime and JS interop., not generated):
   - [x] introduction
   - [x] reactivity
   - [x] props
   - [x] logic
   - [x] events
-  - [ ] bindings 🔥
+  - [x] bindings
+  - [ ] lifecycle 🔥
   - [ ] ...
 - [ ] ...
 - [ ] SSR
