@@ -1,7 +1,10 @@
+import 'package:meta/meta.dart';
+
 typedef Node = Object;
 
-Node? getNextSibling(Node node) {
-  return null;
+@optionalTypeArgs
+T getNextSibling<T extends Node?>(Node node) {
+  return null as T;
 }
 
 void remove(Node node) {}

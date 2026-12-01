@@ -1,29 +1,27 @@
+import 'package:meta/meta.dart';
 import 'package:svelte_runtime/src/reactivity.dart' as reactivity;
 
-// TODO(runes): Revisit examples with props. Try switch to `typedef`s.
-abstract interface class Bindable<T> implements Prop<T> {
-  void set(T value);
-}
-
-Bindable<T> bindable<T>([T? defaultValue]) {
-  throw UnsupportedError('Should be removed from generated components');
-}
-
-// TODO(runes): Revisit examples with props. Try switch to `typedef`s.
+@optionalTypeArgs
 abstract interface class Prop<T> {
+  const factory Prop(T Function() getter) = reactivity.Prop<T>;
+
+  const factory Prop.value(T value) = reactivity.DefaultProp<T>;
+
   T call();
 }
 
-// TODO(runes): Add `callback` function for callable props.
-Prop<T> prop<T>([T? defaultValue]) {
-  throw UnsupportedError('Should be removed from generated components');
-}
+@optionalTypeArgs
+abstract interface class Bindable<T> implements Prop<T> {
+  const factory Bindable(T Function() getter, void Function(T value) setter) =
+      reactivity.BindableProp<T>;
 
-abstract interface class State<T> {
-  T call();
+  const factory Bindable.value(T value) = reactivity.DefaultProp<T>;
 
   void set(T value);
+}
 
+@optionalTypeArgs
+abstract interface class State<T> implements Bindable<T> {
   void update(void Function(T value) callback);
 }
 
@@ -35,9 +33,8 @@ State<T> lateState<T>() {
   return reactivity.createLateState<T>();
 }
 
-abstract interface class Derived<T> {
-  T call();
-}
+@optionalTypeArgs
+abstract interface class Derived<T> implements Prop<T> {}
 
 Derived<T> derived<T>(T Function() callback) {
   return reactivity.createDerived<T>(callback);

@@ -25,11 +25,12 @@ void checkMutation(Value source) {
 }
 
 @optionalTypeArgs
-base mixin Value<T> on Signal {
+base mixin Value<T> on Signal implements runes.Prop<T> {
   List<Reaction>? reactions;
 
   abstract T value;
 
+  @override
   T call() {
     Value<T> self = this;
 

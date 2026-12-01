@@ -3,7 +3,7 @@ import 'package:svelte_runtime/src/runes.dart' as runes;
 
 @optionalTypeArgs
 final class BindableProp<T> extends Prop<T> implements runes.Bindable<T> {
-  new(super.getter, this.setter);
+  const new(super.getter, this.setter);
 
   final void Function(T value) setter;
 

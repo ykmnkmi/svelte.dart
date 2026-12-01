@@ -10,10 +10,9 @@ import 'package:svelte_runtime/src/unsafe_cast.dart';
 import 'package:web/web.dart';
 
 @optionalTypeArgs
-typedef RenderValue<T> = void Function(Node anchor, Value<Object?> value);
+typedef RenderValue<T> = void Function(Node anchor, Value<T> value);
 
-@optionalTypeArgs
-typedef RenderError = void Function(Node anchor, Value<Object?> ewrror);
+typedef RenderError = void Function(Node anchor, Value<Object?> error);
 
 enum AwaitState { pending, then, catch_ }
 
@@ -21,7 +20,7 @@ void awaitBlock<T>(
   Node node,
   FutureOr<T> Function() getInput, [
   Render? pendingRender,
-  RenderValue? thenRender,
+  RenderValue<T>? thenRender,
   RenderError? catchRender,
 ]) {
   if (hydrating) {
